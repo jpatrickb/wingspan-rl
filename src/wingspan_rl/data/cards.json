@@ -1,0 +1,4973 @@
+{
+ "birds": [
+  {
+   "name": "Acorn Woodpecker",
+   "scientific": "Melanerpes formicivorus",
+   "habitats": [
+    "forest"
+   ],
+   "food_cost": {
+    "seed": 3
+   },
+   "points": 5,
+   "nest": "cavity",
+   "egg_limit": 4,
+   "wingspan": 46,
+   "power_color": "brown",
+   "power_text": "Gain 1 [seed] from the birdfeeder, if available. You may cache it on this bird.",
+   "predator": false,
+   "flocking": false,
+   "bonus_icon": false,
+   "bonus_flags": [
+    "Bird Feeder",
+    "Forester",
+    "Nest Box Builder"
+   ]
+  },
+  {
+   "name": "American Avocet",
+   "scientific": "Recurvirostra americana",
+   "habitats": [
+    "wetland"
+   ],
+   "food_cost": {
+    "invertebrate": 2,
+    "seed": 1
+   },
+   "points": 6,
+   "nest": "ground",
+   "egg_limit": 2,
+   "wingspan": 79,
+   "power_color": "pink",
+   "power_text": "When another player takes the \u201clay eggs\u201d action, lay 1 [egg] on another bird with a [ground] nest.",
+   "predator": false,
+   "flocking": false,
+   "bonus_icon": false,
+   "bonus_flags": [
+    "Bird Feeder",
+    "Cartographer",
+    "Enclosure Builder",
+    "Large Bird Specialist",
+    "Wetland Scientist"
+   ]
+  },
+  {
+   "name": "American Bittern",
+   "scientific": "Botaurus lentiginosus",
+   "habitats": [
+    "wetland"
+   ],
+   "food_cost": {
+    "invertebrate": 1,
+    "fish": 1,
+    "rodent": 1
+   },
+   "points": 7,
+   "nest": "platform",
+   "egg_limit": 2,
+   "wingspan": 107,
+   "power_color": "brown",
+   "power_text": "Player(s) with the fewest birds in their [wetland] draw 1 [card].",
+   "predator": false,
+   "flocking": false,
+   "bonus_icon": false,
+   "bonus_flags": [
+    "Cartographer",
+    "Fishery Manager",
+    "Large Bird Specialist",
+    "Platform Builder",
+    "Rodentologist",
+    "Wetland Scientist"
+   ]
+  },
+  {
+   "name": "American Coot",
+   "scientific": "Fulica americana",
+   "habitats": [
+    "wetland"
+   ],
+   "food_cost": {
+    "seed": 1,
+    "wild": 1
+   },
+   "points": 3,
+   "nest": "platform",
+   "egg_limit": 5,
+   "wingspan": 61,
+   "power_color": "brown",
+   "power_text": "Tuck 1 [card] from your hand behind this bird. If you do, draw 1 [card].",
+   "predator": false,
+   "flocking": true,
+   "bonus_icon": false,
+   "bonus_flags": [
+    "Backyard Birder",
+    "Bird Counter",
+    "Bird Feeder",
+    "Cartographer",
+    "Platform Builder",
+    "Wetland Scientist"
+   ]
+  },
+  {
+   "name": "American Crow",
+   "scientific": "Corvus brachyrhynchos",
+   "habitats": [
+    "forest",
+    "grassland",
+    "wetland"
+   ],
+   "food_cost": {
+    "wild": 1
+   },
+   "points": 4,
+   "nest": "platform",
+   "egg_limit": 2,
+   "wingspan": 99,
+   "power_color": "brown",
+   "power_text": "Discard 1 [egg] from any of your other birds to gain 1 [wild] from the supply.",
+   "predator": false,
+   "flocking": false,
+   "bonus_icon": false,
+   "bonus_flags": [
+    "Cartographer",
+    "Large Bird Specialist",
+    "Platform Builder"
+   ]
+  },
+  {
+   "name": "American Goldfinch",
+   "scientific": "Spinus tristis",
+   "habitats": [
+    "grassland"
+   ],
+   "food_cost": {
+    "seed": 2
+   },
+   "points": 3,
+   "nest": "bowl",
+   "egg_limit": 3,
+   "wingspan": 23,
+   "power_color": "white",
+   "power_text": "Gain 3 [seed] from the supply.",
+   "predator": false,
+   "flocking": false,
+   "bonus_icon": false,
+   "bonus_flags": [
+    "Backyard Birder",
+    "Bird Feeder",
+    "Cartographer",
+    "Passerine Specialist",
+    "Photographer",
+    "Prairie Manager",
+    "Wildlife Gardener"
+   ]
+  },
+  {
+   "name": "American Kestrel",
+   "scientific": "Falco sparverius",
+   "habitats": [
+    "grassland"
+   ],
+   "food_cost": {
+    "invertebrate": 1,
+    "rodent": 1
+   },
+   "points": 5,
+   "nest": "cavity",
+   "egg_limit": 3,
+   "wingspan": 56,
+   "power_color": "brown",
+   "power_text": "Roll all dice not in birdfeeder. If any are [rodent], cache 1 [rodent] from the supply on this bird.",
+   "predator": true,
+   "flocking": false,
+   "bonus_icon": false,
+   "bonus_flags": [
+    "Cartographer",
+    "Falconer",
+    "Nest Box Builder",
+    "Prairie Manager",
+    "Rodentologist"
+   ]
+  },
+  {
+   "name": "American Oystercatcher",
+   "scientific": "Haematopus palliatus",
+   "habitats": [
+    "wetland"
+   ],
+   "food_cost": {
+    "invertebrate": 2
+   },
+   "points": 5,
+   "nest": "ground",
+   "egg_limit": 2,
+   "wingspan": 81,
+   "power_color": "white",
+   "power_text": "Draw [card] equal to the number of players +1. Starting with you and proceeding clockwise, each player selects 1 of those cards and places it in their hand. You keep the extra card.",
+   "predator": false,
+   "flocking": false,
+   "bonus_icon": false,
+   "bonus_flags": [
+    "Cartographer",
+    "Enclosure Builder",
+    "Food Web Expert",
+    "Large Bird Specialist",
+    "Wetland Scientist"
+   ]
+  },
+  {
+   "name": "American Robin",
+   "scientific": "Turdus migratorius",
+   "habitats": [
+    "forest",
+    "grassland"
+   ],
+   "food_cost": {
+    "slash": [
+     "fruit",
+     "invertebrate"
+    ]
+   },
+   "points": 1,
+   "nest": "bowl",
+   "egg_limit": 4,
+   "wingspan": 43,
+   "power_color": "brown",
+   "power_text": "Tuck 1 [card] from your hand behind this bird. If you do, draw 1 [card].",
+   "predator": false,
+   "flocking": true,
+   "bonus_icon": false,
+   "bonus_flags": [
+    "Backyard Birder",
+    "Bird Counter",
+    "Cartographer",
+    "Viticulturalist",
+    "Wildlife Gardener"
+   ]
+  },
+  {
+   "name": "American White Pelican",
+   "scientific": "Pelecanus erythrorhynchos",
+   "habitats": [
+    "wetland"
+   ],
+   "food_cost": {
+    "fish": 2
+   },
+   "points": 5,
+   "nest": "ground",
+   "egg_limit": 1,
+   "wingspan": 274,
+   "power_color": "brown",
+   "power_text": "Discard 1 [fish] to tuck 2 [card] from the deck behind this bird.",
+   "predator": false,
+   "flocking": true,
+   "bonus_icon": false,
+   "bonus_flags": [
+    "Bird Counter",
+    "Cartographer",
+    "Enclosure Builder",
+    "Fishery Manager",
+    "Large Bird Specialist",
+    "Photographer",
+    "Wetland Scientist"
+   ]
+  },
+  {
+   "name": "American Woodcock",
+   "scientific": "Scolopax minor",
+   "habitats": [
+    "forest",
+    "grassland"
+   ],
+   "food_cost": {
+    "invertebrate": 2,
+    "seed": 1
+   },
+   "points": 9,
+   "nest": "ground",
+   "egg_limit": 2,
+   "wingspan": 46,
+   "power_color": "none",
+   "power_text": null,
+   "predator": false,
+   "flocking": false,
+   "bonus_icon": false,
+   "bonus_flags": [
+    "Bird Feeder",
+    "Cartographer",
+    "Enclosure Builder"
+   ]
+  },
+  {
+   "name": "Anhinga",
+   "scientific": "Anhinga anhinga",
+   "habitats": [
+    "wetland"
+   ],
+   "food_cost": {
+    "fish": 2
+   },
+   "points": 6,
+   "nest": "platform",
+   "egg_limit": 2,
+   "wingspan": 114,
+   "power_color": "brown",
+   "power_text": "Roll all dice not in birdfeeder. If any are [fish], cache 1 [fish] from the supply on this bird.",
+   "predator": true,
+   "flocking": false,
+   "bonus_icon": false,
+   "bonus_flags": [
+    "Falconer",
+    "Fishery Manager",
+    "Large Bird Specialist",
+    "Platform Builder",
+    "Wetland Scientist"
+   ]
+  },
+  {
+   "name": "Anna's Hummingbird",
+   "scientific": "Calypte anna",
+   "habitats": [
+    "forest",
+    "grassland",
+    "wetland"
+   ],
+   "food_cost": {
+    "wild": 1
+   },
+   "points": 4,
+   "nest": "bowl",
+   "egg_limit": 2,
+   "wingspan": 13,
+   "power_color": "brown",
+   "power_text": "Each player gains 1 [die] from the birdfeeder, starting with the player of your choice.",
+   "predator": false,
+   "flocking": false,
+   "bonus_icon": false,
+   "bonus_flags": [
+    "Historian",
+    "Passerine Specialist",
+    "Wildlife Gardener"
+   ]
+  },
+  {
+   "name": "Ash-Throated Flycatcher",
+   "scientific": "Myiarchus cinerascens",
+   "habitats": [
+    "grassland"
+   ],
+   "food_cost": {
+    "invertebrate": 2,
+    "fruit": 1
+   },
+   "points": 4,
+   "nest": "cavity",
+   "egg_limit": 4,
+   "wingspan": 30,
+   "power_color": "white",
+   "power_text": "Lay 1 [egg] on each of your birds with a [cavity] nest.",
+   "predator": false,
+   "flocking": false,
+   "bonus_icon": false,
+   "bonus_flags": [
+    "Anatomist",
+    "Nest Box Builder",
+    "Passerine Specialist",
+    "Photographer",
+    "Prairie Manager",
+    "Viticulturalist"
+   ]
+  },
+  {
+   "name": "Atlantic Puffin",
+   "scientific": "Fratercula arctica",
+   "habitats": [
+    "wetland"
+   ],
+   "food_cost": {
+    "fish": 3
+   },
+   "points": 8,
+   "nest": "wild",
+   "egg_limit": 1,
+   "wingspan": 53,
+   "power_color": "white",
+   "power_text": "Draw 2 new bonus cards and keep 1.",
+   "predator": false,
+   "flocking": false,
+   "bonus_icon": true,
+   "bonus_flags": [
+    "Cartographer",
+    "Enclosure Builder",
+    "Fishery Manager",
+    "Nest Box Builder",
+    "Platform Builder",
+    "Wetland Scientist",
+    "Wildlife Gardener"
+   ]
+  },
+  {
+   "name": "Baird's Sparrow",
+   "scientific": "Ammodramus bairdii",
+   "habitats": [
+    "grassland"
+   ],
+   "food_cost": {
+    "invertebrate": 1,
+    "seed": 1
+   },
+   "points": 3,
+   "nest": "ground",
+   "egg_limit": 2,
+   "wingspan": 23,
+   "power_color": "brown",
+   "power_text": "Lay 1 [egg] on any bird.",
+   "predator": false,
+   "flocking": false,
+   "bonus_icon": false,
+   "bonus_flags": [
+    "Backyard Birder",
+    "Bird Feeder",
+    "Enclosure Builder",
+    "Historian",
+    "Passerine Specialist",
+    "Prairie Manager"
+   ]
+  },
+  {
+   "name": "Bald Eagle",
+   "scientific": "Haliaeetus leucocephalus",
+   "habitats": [
+    "wetland"
+   ],
+   "food_cost": {
+    "fish": 2,
+    "rodent": 1
+   },
+   "points": 9,
+   "nest": "platform",
+   "egg_limit": 1,
+   "wingspan": 203,
+   "power_color": "white",
+   "power_text": "Gain all [fish] that are in the birdfeeder.",
+   "predator": false,
+   "flocking": false,
+   "bonus_icon": false,
+   "bonus_flags": [
+    "Fishery Manager",
+    "Large Bird Specialist",
+    "Platform Builder",
+    "Rodentologist",
+    "Wetland Scientist"
+   ]
+  },
+  {
+   "name": "Baltimore Oriole",
+   "scientific": "Icterus galbula",
+   "habitats": [
+    "forest"
+   ],
+   "food_cost": {
+    "invertebrate": 1,
+    "fruit": 2
+   },
+   "points": 9,
+   "nest": "wild",
+   "egg_limit": 2,
+   "wingspan": 30,
+   "power_color": "brown",
+   "power_text": "All players gain 1 [fruit] from the supply.",
+   "predator": false,
+   "flocking": false,
+   "bonus_icon": false,
+   "bonus_flags": [
+    "Cartographer",
+    "Enclosure Builder",
+    "Forester",
+    "Nest Box Builder",
+    "Passerine Specialist",
+    "Platform Builder",
+    "Viticulturalist",
+    "Wildlife Gardener"
+   ]
+  },
+  {
+   "name": "Barn Owl",
+   "scientific": "Tyto alba",
+   "habitats": [
+    "forest",
+    "grassland",
+    "wetland"
+   ],
+   "food_cost": {
+    "rodent": 2
+   },
+   "points": 5,
+   "nest": "cavity",
+   "egg_limit": 4,
+   "wingspan": 107,
+   "power_color": "brown",
+   "power_text": "Roll all dice not in birdfeeder. If any are [rodent], cache 1 [rodent] from the supply on this bird.",
+   "predator": true,
+   "flocking": false,
+   "bonus_icon": false,
+   "bonus_flags": [
+    "Falconer",
+    "Large Bird Specialist",
+    "Nest Box Builder",
+    "Rodentologist"
+   ]
+  },
+  {
+   "name": "Barn Swallow",
+   "scientific": "Hirundo rustica",
+   "habitats": [
+    "grassland",
+    "wetland"
+   ],
+   "food_cost": {
+    "invertebrate": 1
+   },
+   "points": 1,
+   "nest": "wild",
+   "egg_limit": 3,
+   "wingspan": 38,
+   "power_color": "brown",
+   "power_text": "Tuck 1 [card] from your hand behind this bird. If you do, draw 1 [card].",
+   "predator": false,
+   "flocking": true,
+   "bonus_icon": false,
+   "bonus_flags": [
+    "Backyard Birder",
+    "Bird Counter",
+    "Enclosure Builder",
+    "Food Web Expert",
+    "Nest Box Builder",
+    "Platform Builder",
+    "Wildlife Gardener"
+   ]
+  },
+  {
+   "name": "Barred Owl",
+   "scientific": "Strix varia",
+   "habitats": [
+    "forest"
+   ],
+   "food_cost": {
+    "rodent": 1
+   },
+   "points": 3,
+   "nest": "cavity",
+   "egg_limit": 2,
+   "wingspan": 107,
+   "power_color": "brown",
+   "power_text": "Look at a [card] from the deck. If less than 75cm, tuck it behind this bird. If not, discard it.",
+   "predator": true,
+   "flocking": false,
+   "bonus_icon": false,
+   "bonus_flags": [
+    "Backyard Birder",
+    "Falconer",
+    "Forester",
+    "Large Bird Specialist",
+    "Nest Box Builder",
+    "Rodentologist"
+   ]
+  },
+  {
+   "name": "Barrow's Goldeneye",
+   "scientific": "Bucephala islandica",
+   "habitats": [
+    "wetland"
+   ],
+   "food_cost": {
+    "invertebrate": 1,
+    "seed": 1,
+    "fish": 1
+   },
+   "points": 5,
+   "nest": "cavity",
+   "egg_limit": 4,
+   "wingspan": 71,
+   "power_color": "pink",
+   "power_text": "When another player takes the \u201clay eggs\u201d action, lay 1 [egg] on another bird with a [cavity] nest.",
+   "predator": false,
+   "flocking": false,
+   "bonus_icon": false,
+   "bonus_flags": [
+    "Anatomist",
+    "Bird Feeder",
+    "Fishery Manager",
+    "Historian",
+    "Large Bird Specialist",
+    "Nest Box Builder",
+    "Photographer",
+    "Wetland Scientist"
+   ]
+  },
+  {
+   "name": "Bell's Vireo",
+   "scientific": "Vireo bellii",
+   "habitats": [
+    "forest",
+    "grassland"
+   ],
+   "food_cost": {
+    "invertebrate": 2
+   },
+   "points": 4,
+   "nest": "wild",
+   "egg_limit": 2,
+   "wingspan": 18,
+   "power_color": "white",
+   "power_text": "Draw 2 new bonus cards and keep 1.",
+   "predator": false,
+   "flocking": false,
+   "bonus_icon": true,
+   "bonus_flags": [
+    "Enclosure Builder",
+    "Food Web Expert",
+    "Historian",
+    "Nest Box Builder",
+    "Passerine Specialist",
+    "Platform Builder",
+    "Wildlife Gardener"
+   ]
+  },
+  {
+   "name": "Belted Kingfisher",
+   "scientific": "Megaceryle alcyon",
+   "habitats": [
+    "wetland"
+   ],
+   "food_cost": {
+    "fish": 1,
+    "wild": 1
+   },
+   "points": 4,
+   "nest": "wild",
+   "egg_limit": 4,
+   "wingspan": 53,
+   "power_color": "pink",
+   "power_text": "When another player plays a bird in their [wetland], gain 1 [fish] from the supply.",
+   "predator": false,
+   "flocking": false,
+   "bonus_icon": false,
+   "bonus_flags": [
+    "Enclosure Builder",
+    "Fishery Manager",
+    "Nest Box Builder",
+    "Platform Builder",
+    "Wetland Scientist",
+    "Wildlife Gardener"
+   ]
+  },
+  {
+   "name": "Bewick's Wren",
+   "scientific": "Thryomanes bewickii",
+   "habitats": [
+    "forest",
+    "grassland",
+    "wetland"
+   ],
+   "food_cost": {
+    "invertebrate": 2,
+    "seed": 1
+   },
+   "points": 4,
+   "nest": "cavity",
+   "egg_limit": 3,
+   "wingspan": 18,
+   "power_color": "brown",
+   "power_text": "If this bird is to the right of all other birds in its habitat, move it to another habitat.",
+   "predator": false,
+   "flocking": false,
+   "bonus_icon": false,
+   "bonus_flags": [
+    "Bird Feeder",
+    "Historian",
+    "Nest Box Builder",
+    "Passerine Specialist"
+   ]
+  },
+  {
+   "name": "Black Skimmer",
+   "scientific": "Rynchops niger",
+   "habitats": [
+    "wetland"
+   ],
+   "food_cost": {
+    "fish": 2
+   },
+   "points": 6,
+   "nest": "ground",
+   "egg_limit": 2,
+   "wingspan": 112,
+   "power_color": "brown",
+   "power_text": "Roll all dice not in birdfeeder. If any are [fish], cache 1 [fish] from the supply on this bird.",
+   "predator": true,
+   "flocking": false,
+   "bonus_icon": false,
+   "bonus_flags": [
+    "Enclosure Builder",
+    "Falconer",
+    "Fishery Manager",
+    "Large Bird Specialist",
+    "Photographer",
+    "Wetland Scientist"
+   ]
+  },
+  {
+   "name": "Black Tern",
+   "scientific": "Chlidonias niger",
+   "habitats": [
+    "wetland"
+   ],
+   "food_cost": {
+    "slash": [
+     "fish",
+     "invertebrate"
+    ]
+   },
+   "points": 4,
+   "nest": "wild",
+   "egg_limit": 2,
+   "wingspan": 61,
+   "power_color": "brown",
+   "power_text": "Draw 1 [card]. If you do, discard 1 [card] from your hand at the end of your turn.",
+   "predator": false,
+   "flocking": false,
+   "bonus_icon": false,
+   "bonus_flags": [
+    "Enclosure Builder",
+    "Fishery Manager",
+    "Nest Box Builder",
+    "Photographer",
+    "Platform Builder",
+    "Wetland Scientist",
+    "Wildlife Gardener"
+   ]
+  },
+  {
+   "name": "Black Vulture",
+   "scientific": "Coragyps atratus",
+   "habitats": [
+    "forest"
+   ],
+   "food_cost": {},
+   "points": 2,
+   "nest": "cavity",
+   "egg_limit": 1,
+   "wingspan": 150,
+   "power_color": "pink",
+   "power_text": "When another player's [predator] succeeds, gain 1 [die] from the birdfeeder.",
+   "predator": false,
+   "flocking": false,
+   "bonus_icon": false,
+   "bonus_flags": [
+    "Backyard Birder",
+    "Forester",
+    "Large Bird Specialist",
+    "Nest Box Builder",
+    "Photographer"
+   ]
+  },
+  {
+   "name": "Black-Bellied Whistling-Duck",
+   "scientific": "Dendrocygna autumnalis",
+   "habitats": [
+    "wetland"
+   ],
+   "food_cost": {
+    "seed": 2
+   },
+   "points": 2,
+   "nest": "cavity",
+   "egg_limit": 5,
+   "wingspan": 76,
+   "power_color": "brown",
+   "power_text": "Discard 1 [seed] to tuck 2 [card] from the deck behind this bird.",
+   "predator": false,
+   "flocking": true,
+   "bonus_icon": false,
+   "bonus_flags": [
+    "Anatomist",
+    "Backyard Birder",
+    "Bird Counter",
+    "Bird Feeder",
+    "Large Bird Specialist",
+    "Nest Box Builder",
+    "Photographer",
+    "Wetland Scientist"
+   ]
+  },
+  {
+   "name": "Black-Billed Magpie",
+   "scientific": "Pica hudsonia",
+   "habitats": [
+    "grassland"
+   ],
+   "food_cost": {
+    "wild": 2
+   },
+   "points": 3,
+   "nest": "wild",
+   "egg_limit": 3,
+   "wingspan": 64,
+   "power_color": "pink",
+   "power_text": "When another player's [predator] succeeds, gain 1 [die] from the birdfeeder.",
+   "predator": false,
+   "flocking": false,
+   "bonus_icon": false,
+   "bonus_flags": [
+    "Anatomist",
+    "Backyard Birder",
+    "Enclosure Builder",
+    "Nest Box Builder",
+    "Photographer",
+    "Platform Builder",
+    "Prairie Manager",
+    "Wildlife Gardener"
+   ]
+  },
+  {
+   "name": "Black-Crowned Night-Heron",
+   "scientific": "Nycticorax nycticorax",
+   "habitats": [
+    "wetland"
+   ],
+   "food_cost": {
+    "invertebrate": 1,
+    "fish": 1,
+    "rodent": 1
+   },
+   "points": 9,
+   "nest": "platform",
+   "egg_limit": 2,
+   "wingspan": 112,
+   "power_color": "brown",
+   "power_text": "Discard 1 [egg] from any of your other birds to gain 1 [wild] from the supply.",
+   "predator": false,
+   "flocking": false,
+   "bonus_icon": false,
+   "bonus_flags": [
+    "Anatomist",
+    "Fishery Manager",
+    "Large Bird Specialist",
+    "Photographer",
+    "Platform Builder",
+    "Rodentologist",
+    "Wetland Scientist"
+   ]
+  },
+  {
+   "name": "Black-Necked Stilt",
+   "scientific": "Himantopus mexicanus",
+   "habitats": [
+    "wetland"
+   ],
+   "food_cost": {
+    "invertebrate": 2
+   },
+   "points": 4,
+   "nest": "ground",
+   "egg_limit": 2,
+   "wingspan": 74,
+   "power_color": "white",
+   "power_text": "Draw 2 [card].",
+   "predator": false,
+   "flocking": false,
+   "bonus_icon": false,
+   "bonus_flags": [
+    "Anatomist",
+    "Enclosure Builder",
+    "Food Web Expert",
+    "Large Bird Specialist",
+    "Photographer",
+    "Wetland Scientist"
+   ]
+  },
+  {
+   "name": "Blue Grosbeak",
+   "scientific": "Passerina caerulea",
+   "habitats": [
+    "forest",
+    "grassland",
+    "wetland"
+   ],
+   "food_cost": {
+    "invertebrate": 1,
+    "seed": 2
+   },
+   "points": 4,
+   "nest": "bowl",
+   "egg_limit": 3,
+   "wingspan": 28,
+   "power_color": "brown",
+   "power_text": "If this bird is to the right of all other birds in its habitat, move it to another habitat.",
+   "predator": false,
+   "flocking": false,
+   "bonus_icon": false,
+   "bonus_flags": [
+    "Anatomist",
+    "Bird Feeder",
+    "Passerine Specialist",
+    "Photographer",
+    "Wildlife Gardener"
+   ]
+  },
+  {
+   "name": "Blue Jay",
+   "scientific": "Cyanocitta cristata",
+   "habitats": [
+    "forest"
+   ],
+   "food_cost": {
+    "seed": 1,
+    "wild": 1
+   },
+   "points": 3,
+   "nest": "bowl",
+   "egg_limit": 2,
+   "wingspan": 41,
+   "power_color": "brown",
+   "power_text": "Gain 1 [seed] from the birdfeeder, if available. You may cache it on this bird.",
+   "predator": false,
+   "flocking": false,
+   "bonus_icon": false,
+   "bonus_flags": [
+    "Backyard Birder",
+    "Bird Feeder",
+    "Forester",
+    "Photographer",
+    "Wildlife Gardener"
+   ]
+  },
+  {
+   "name": "Blue-Gray Gnatcatcher",
+   "scientific": "Polioptila caerulea",
+   "habitats": [
+    "forest"
+   ],
+   "food_cost": {
+    "invertebrate": 1
+   },
+   "points": 1,
+   "nest": "bowl",
+   "egg_limit": 3,
+   "wingspan": 15,
+   "power_color": "brown",
+   "power_text": "Gain 1 [invertebrate] from the supply.",
+   "predator": false,
+   "flocking": false,
+   "bonus_icon": false,
+   "bonus_flags": [
+    "Backyard Birder",
+    "Food Web Expert",
+    "Forester",
+    "Passerine Specialist",
+    "Photographer",
+    "Wildlife Gardener"
+   ]
+  },
+  {
+   "name": "Blue-Winged Warbler",
+   "scientific": "Vermivora cyanoptera",
+   "habitats": [
+    "forest",
+    "grassland"
+   ],
+   "food_cost": {
+    "invertebrate": 2
+   },
+   "points": 8,
+   "nest": "bowl",
+   "egg_limit": 2,
+   "wingspan": 20,
+   "power_color": "none",
+   "power_text": null,
+   "predator": false,
+   "flocking": false,
+   "bonus_icon": false,
+   "bonus_flags": [
+    "Anatomist",
+    "Food Web Expert",
+    "Passerine Specialist",
+    "Photographer",
+    "Wildlife Gardener"
+   ]
+  },
+  {
+   "name": "Bobolink",
+   "scientific": "Dolichonyx oryzivorus",
+   "habitats": [
+    "grassland"
+   ],
+   "food_cost": {
+    "invertebrate": 1,
+    "seed": 2
+   },
+   "points": 4,
+   "nest": "ground",
+   "egg_limit": 3,
+   "wingspan": 30,
+   "power_color": "white",
+   "power_text": "Lay 1 [egg] on each of your birds with a [ground] nest.",
+   "predator": false,
+   "flocking": false,
+   "bonus_icon": false,
+   "bonus_flags": [
+    "Bird Feeder",
+    "Enclosure Builder",
+    "Passerine Specialist",
+    "Prairie Manager"
+   ]
+  },
+  {
+   "name": "Brewer's Blackbird",
+   "scientific": "Euphagus cyanocephalus",
+   "habitats": [
+    "grassland"
+   ],
+   "food_cost": {
+    "seed": 1,
+    "wild": 1
+   },
+   "points": 3,
+   "nest": "bowl",
+   "egg_limit": 3,
+   "wingspan": 41,
+   "power_color": "brown",
+   "power_text": "Tuck 1 [card] from your hand behind this bird. If you do, you may also lay 1 [egg] on this bird.",
+   "predator": false,
+   "flocking": true,
+   "bonus_icon": false,
+   "bonus_flags": [
+    "Backyard Birder",
+    "Bird Counter",
+    "Bird Feeder",
+    "Historian",
+    "Photographer",
+    "Prairie Manager",
+    "Wildlife Gardener"
+   ]
+  },
+  {
+   "name": "Bronzed Cowbird",
+   "scientific": "Molothrus aeneus",
+   "habitats": [
+    "grassland"
+   ],
+   "food_cost": {
+    "invertebrate": 1,
+    "seed": 1
+   },
+   "points": 5,
+   "nest": "none",
+   "egg_limit": 0,
+   "wingspan": 36,
+   "power_color": "pink",
+   "power_text": "When another player takes the \u201clay eggs\u201d action, lay 1 [egg] on a bird with a [bowl] nest.",
+   "predator": false,
+   "flocking": false,
+   "bonus_icon": false,
+   "bonus_flags": [
+    "Bird Feeder",
+    "Photographer",
+    "Prairie Manager"
+   ]
+  },
+  {
+   "name": "Brown Pelican",
+   "scientific": "Pelecanus occidentalis",
+   "habitats": [
+    "wetland"
+   ],
+   "food_cost": {
+    "fish": 2
+   },
+   "points": 4,
+   "nest": "platform",
+   "egg_limit": 2,
+   "wingspan": 201,
+   "power_color": "white",
+   "power_text": "Gain 3 [fish] from the supply.",
+   "predator": false,
+   "flocking": false,
+   "bonus_icon": false,
+   "bonus_flags": [
+    "Fishery Manager",
+    "Large Bird Specialist",
+    "Photographer",
+    "Platform Builder",
+    "Wetland Scientist"
+   ]
+  },
+  {
+   "name": "Brown-Headed Cowbird",
+   "scientific": "Molothrus ater",
+   "habitats": [
+    "grassland"
+   ],
+   "food_cost": {
+    "seed": 1
+   },
+   "points": 3,
+   "nest": "none",
+   "egg_limit": 0,
+   "wingspan": 30,
+   "power_color": "pink",
+   "power_text": "When another player takes the \u201clay eggs\u201d action, lay 1 [egg] on a bird with a [bowl] nest.",
+   "predator": false,
+   "flocking": false,
+   "bonus_icon": false,
+   "bonus_flags": [
+    "Anatomist",
+    "Backyard Birder",
+    "Bird Feeder",
+    "Passerine Specialist",
+    "Photographer",
+    "Prairie Manager"
+   ]
+  },
+  {
+   "name": "Burrowing Owl",
+   "scientific": "Athene cunicularia",
+   "habitats": [
+    "grassland"
+   ],
+   "food_cost": {
+    "invertebrate": 1,
+    "rodent": 1
+   },
+   "points": 5,
+   "nest": "wild",
+   "egg_limit": 4,
+   "wingspan": 53,
+   "power_color": "brown",
+   "power_text": "Roll all dice not in birdfeeder. If any are [rodent], cache 1 [rodent] from the supply on this bird.",
+   "predator": true,
+   "flocking": false,
+   "bonus_icon": false,
+   "bonus_flags": [
+    "Enclosure Builder",
+    "Falconer",
+    "Nest Box Builder",
+    "Platform Builder",
+    "Prairie Manager",
+    "Rodentologist",
+    "Wildlife Gardener"
+   ]
+  },
+  {
+   "name": "Bushtit",
+   "scientific": "Psaltriparus minimus",
+   "habitats": [
+    "forest",
+    "grassland",
+    "wetland"
+   ],
+   "food_cost": {
+    "invertebrate": 1,
+    "seed": 1
+   },
+   "points": 2,
+   "nest": "wild",
+   "egg_limit": 5,
+   "wingspan": 15,
+   "power_color": "brown",
+   "power_text": "Tuck 1 [card] from your hand behind this bird. If you do, you may also lay 1 [egg] on this bird.",
+   "predator": false,
+   "flocking": true,
+   "bonus_icon": false,
+   "bonus_flags": [
+    "Backyard Birder",
+    "Bird Counter",
+    "Bird Feeder",
+    "Enclosure Builder",
+    "Nest Box Builder",
+    "Passerine Specialist",
+    "Platform Builder",
+    "Wildlife Gardener"
+   ]
+  },
+  {
+   "name": "California Condor",
+   "scientific": "Gymnogyps californianus",
+   "habitats": [
+    "forest",
+    "grassland",
+    "wetland"
+   ],
+   "food_cost": {},
+   "points": 1,
+   "nest": "ground",
+   "egg_limit": 1,
+   "wingspan": 277,
+   "power_color": "white",
+   "power_text": "Draw 2 new bonus cards and keep 1.",
+   "predator": false,
+   "flocking": false,
+   "bonus_icon": true,
+   "bonus_flags": [
+    "Backyard Birder",
+    "Cartographer",
+    "Enclosure Builder",
+    "Large Bird Specialist"
+   ]
+  },
+  {
+   "name": "California Quail",
+   "scientific": "Callipepla californica",
+   "habitats": [
+    "forest",
+    "grassland"
+   ],
+   "food_cost": {
+    "invertebrate": 1,
+    "seed": 2
+   },
+   "points": 3,
+   "nest": "ground",
+   "egg_limit": 6,
+   "wingspan": 36,
+   "power_color": "brown",
+   "power_text": "Lay 1 [egg] on this bird.",
+   "predator": false,
+   "flocking": false,
+   "bonus_icon": false,
+   "bonus_flags": [
+    "Backyard Birder",
+    "Bird Feeder",
+    "Cartographer",
+    "Enclosure Builder"
+   ]
+  },
+  {
+   "name": "Canada Goose",
+   "scientific": "Branta canadensis",
+   "habitats": [
+    "grassland",
+    "wetland"
+   ],
+   "food_cost": {
+    "seed": 2
+   },
+   "points": 3,
+   "nest": "ground",
+   "egg_limit": 3,
+   "wingspan": 132,
+   "power_color": "brown",
+   "power_text": "Discard 1 [seed] to tuck 2 [card] from the deck behind this bird.",
+   "predator": false,
+   "flocking": true,
+   "bonus_icon": false,
+   "bonus_flags": [
+    "Backyard Birder",
+    "Bird Counter",
+    "Bird Feeder",
+    "Cartographer",
+    "Enclosure Builder",
+    "Large Bird Specialist"
+   ]
+  },
+  {
+   "name": "Carolina Chickadee",
+   "scientific": "Poecile carolinensis",
+   "habitats": [
+    "forest"
+   ],
+   "food_cost": {
+    "slash": [
+     "invertebrate",
+     "seed"
+    ]
+   },
+   "points": 2,
+   "nest": "cavity",
+   "egg_limit": 3,
+   "wingspan": 20,
+   "power_color": "brown",
+   "power_text": "Cache 1 [seed] from the supply on this bird.",
+   "predator": false,
+   "flocking": false,
+   "bonus_icon": false,
+   "bonus_flags": [
+    "Backyard Birder",
+    "Bird Feeder",
+    "Cartographer",
+    "Forester",
+    "Nest Box Builder",
+    "Passerine Specialist"
+   ]
+  },
+  {
+   "name": "Carolina Wren",
+   "scientific": "Thryothorus ludovicianus",
+   "habitats": [
+    "forest"
+   ],
+   "food_cost": {
+    "slash": [
+     "fruit",
+     "invertebrate"
+    ]
+   },
+   "points": 1,
+   "nest": "cavity",
+   "egg_limit": 5,
+   "wingspan": 20,
+   "power_color": "white",
+   "power_text": "Draw 2 [card].",
+   "predator": false,
+   "flocking": false,
+   "bonus_icon": false,
+   "bonus_flags": [
+    "Backyard Birder",
+    "Cartographer",
+    "Forester",
+    "Nest Box Builder",
+    "Passerine Specialist",
+    "Viticulturalist"
+   ]
+  },
+  {
+   "name": "Cassin's Finch",
+   "scientific": "Haemorhous cassinii",
+   "habitats": [
+    "forest"
+   ],
+   "food_cost": {
+    "seed": 1,
+    "fruit": 1
+   },
+   "points": 4,
+   "nest": "bowl",
+   "egg_limit": 3,
+   "wingspan": 30,
+   "power_color": "white",
+   "power_text": "Draw 2 new bonus cards and keep 1.",
+   "predator": false,
+   "flocking": false,
+   "bonus_icon": true,
+   "bonus_flags": [
+    "Bird Feeder",
+    "Forester",
+    "Historian",
+    "Passerine Specialist",
+    "Viticulturalist",
+    "Wildlife Gardener"
+   ]
+  },
+  {
+   "name": "Cassin's Sparrow",
+   "scientific": "Peucaea cassinii",
+   "habitats": [
+    "grassland"
+   ],
+   "food_cost": {
+    "invertebrate": 1,
+    "seed": 1
+   },
+   "points": 3,
+   "nest": "ground",
+   "egg_limit": 2,
+   "wingspan": 20,
+   "power_color": "brown",
+   "power_text": "Lay 1 [egg] on any bird.",
+   "predator": false,
+   "flocking": false,
+   "bonus_icon": false,
+   "bonus_flags": [
+    "Backyard Birder",
+    "Bird Feeder",
+    "Enclosure Builder",
+    "Historian",
+    "Passerine Specialist",
+    "Prairie Manager"
+   ]
+  },
+  {
+   "name": "Cedar Waxwing",
+   "scientific": "Bombycilla cedrorum",
+   "habitats": [
+    "forest",
+    "grassland"
+   ],
+   "food_cost": {
+    "fruit": 2
+   },
+   "points": 3,
+   "nest": "bowl",
+   "egg_limit": 3,
+   "wingspan": 25,
+   "power_color": "brown",
+   "power_text": "Tuck 1 [card] from your hand behind this bird. If you do, gain 1 [fruit] from the supply.",
+   "predator": false,
+   "flocking": true,
+   "bonus_icon": false,
+   "bonus_flags": [
+    "Anatomist",
+    "Backyard Birder",
+    "Bird Counter",
+    "Passerine Specialist",
+    "Viticulturalist",
+    "Wildlife Gardener"
+   ]
+  },
+  {
+   "name": "Cerulean Warbler",
+   "scientific": "Setophaga cerulea",
+   "habitats": [
+    "forest"
+   ],
+   "food_cost": {
+    "invertebrate": 1,
+    "seed": 1
+   },
+   "points": 4,
+   "nest": "bowl",
+   "egg_limit": 2,
+   "wingspan": 20,
+   "power_color": "white",
+   "power_text": "Draw 2 new bonus cards and keep 1.",
+   "predator": false,
+   "flocking": false,
+   "bonus_icon": true,
+   "bonus_flags": [
+    "Bird Feeder",
+    "Forester",
+    "Passerine Specialist",
+    "Photographer",
+    "Wildlife Gardener"
+   ]
+  },
+  {
+   "name": "Chestnut-Collared Longspur",
+   "scientific": "Calcarius ornatus",
+   "habitats": [
+    "grassland"
+   ],
+   "food_cost": {
+    "invertebrate": 1,
+    "seed": 2
+   },
+   "points": 5,
+   "nest": "ground",
+   "egg_limit": 4,
+   "wingspan": 25,
+   "power_color": "white",
+   "power_text": "Draw 2 new bonus cards and keep 1.",
+   "predator": false,
+   "flocking": false,
+   "bonus_icon": true,
+   "bonus_flags": [
+    "Anatomist",
+    "Bird Feeder",
+    "Enclosure Builder",
+    "Passerine Specialist",
+    "Photographer",
+    "Prairie Manager"
+   ]
+  },
+  {
+   "name": "Chihuahuan Raven",
+   "scientific": "Corvus cryptoleucus",
+   "habitats": [
+    "grassland"
+   ],
+   "food_cost": {
+    "rodent": 1,
+    "wild": 2
+   },
+   "points": 4,
+   "nest": "platform",
+   "egg_limit": 3,
+   "wingspan": 112,
+   "power_color": "brown",
+   "power_text": "Discard 1 [egg] from any of your other birds to gain 2 [wild] from the supply.",
+   "predator": false,
+   "flocking": false,
+   "bonus_icon": false,
+   "bonus_flags": [
+    "Cartographer",
+    "Large Bird Specialist",
+    "Platform Builder",
+    "Prairie Manager",
+    "Rodentologist"
+   ]
+  },
+  {
+   "name": "Chimney Swift",
+   "scientific": "Chaetura pelagica",
+   "habitats": [
+    "forest",
+    "grassland",
+    "wetland"
+   ],
+   "food_cost": {
+    "invertebrate": 2
+   },
+   "points": 3,
+   "nest": "wild",
+   "egg_limit": 2,
+   "wingspan": 36,
+   "power_color": "brown",
+   "power_text": "If this bird is to the right of all other birds in its habitat, move it to another habitat.",
+   "predator": false,
+   "flocking": false,
+   "bonus_icon": false,
+   "bonus_flags": [
+    "Backyard Birder",
+    "Enclosure Builder",
+    "Food Web Expert",
+    "Nest Box Builder",
+    "Platform Builder",
+    "Wildlife Gardener"
+   ]
+  },
+  {
+   "name": "Chipping Sparrow",
+   "scientific": "Spizella passerina",
+   "habitats": [
+    "forest",
+    "grassland"
+   ],
+   "food_cost": {
+    "slash": [
+     "invertebrate",
+     "seed"
+    ]
+   },
+   "points": 1,
+   "nest": "bowl",
+   "egg_limit": 3,
+   "wingspan": 23,
+   "power_color": "brown",
+   "power_text": "Lay 1 [egg] on any bird.",
+   "predator": false,
+   "flocking": false,
+   "bonus_icon": false,
+   "bonus_flags": [
+    "Backyard Birder",
+    "Bird Feeder",
+    "Passerine Specialist",
+    "Wildlife Gardener"
+   ]
+  },
+  {
+   "name": "Clark's Grebe",
+   "scientific": "Aechmophorus clarkii",
+   "habitats": [
+    "wetland"
+   ],
+   "food_cost": {
+    "fish": 1
+   },
+   "points": 5,
+   "nest": "wild",
+   "egg_limit": 2,
+   "wingspan": 61,
+   "power_color": "brown",
+   "power_text": "Draw 1 [card]. If you do, discard 1 [card] from your hand at the end of your turn.",
+   "predator": false,
+   "flocking": false,
+   "bonus_icon": false,
+   "bonus_flags": [
+    "Enclosure Builder",
+    "Fishery Manager",
+    "Historian",
+    "Nest Box Builder",
+    "Platform Builder",
+    "Wetland Scientist",
+    "Wildlife Gardener"
+   ]
+  },
+  {
+   "name": "Clark's Nutcracker",
+   "scientific": "Nucifraga columbiana",
+   "habitats": [
+    "forest"
+   ],
+   "food_cost": {
+    "seed": 2,
+    "wild": 1
+   },
+   "points": 5,
+   "nest": "platform",
+   "egg_limit": 2,
+   "wingspan": 61,
+   "power_color": "brown",
+   "power_text": "Gain 1 [seed] from the birdfeeder, if available. You may cache it on this bird.",
+   "predator": false,
+   "flocking": false,
+   "bonus_icon": false,
+   "bonus_flags": [
+    "Bird Feeder",
+    "Forester",
+    "Historian",
+    "Platform Builder"
+   ]
+  },
+  {
+   "name": "Common Grackle",
+   "scientific": "Quiscalus quiscula",
+   "habitats": [
+    "forest",
+    "grassland",
+    "wetland"
+   ],
+   "food_cost": {
+    "seed": 1,
+    "wild": 1
+   },
+   "points": 3,
+   "nest": "bowl",
+   "egg_limit": 3,
+   "wingspan": 43,
+   "power_color": "brown",
+   "power_text": "Tuck 1 [card] from your hand behind this bird. If you do, you may also lay 1 [egg] on this bird.",
+   "predator": false,
+   "flocking": true,
+   "bonus_icon": false,
+   "bonus_flags": [
+    "Backyard Birder",
+    "Bird Counter",
+    "Bird Feeder",
+    "Wildlife Gardener"
+   ]
+  },
+  {
+   "name": "Common Loon",
+   "scientific": "Gavia immer",
+   "habitats": [
+    "wetland"
+   ],
+   "food_cost": {
+    "fish": 1,
+    "wild": 1
+   },
+   "points": 6,
+   "nest": "ground",
+   "egg_limit": 1,
+   "wingspan": 117,
+   "power_color": "brown",
+   "power_text": "Player(s) with the fewest birds in their [wetland] draw 1 [card].",
+   "predator": false,
+   "flocking": false,
+   "bonus_icon": false,
+   "bonus_flags": [
+    "Enclosure Builder",
+    "Fishery Manager",
+    "Large Bird Specialist",
+    "Wetland Scientist"
+   ]
+  },
+  {
+   "name": "Common Merganser",
+   "scientific": "Mergus merganser",
+   "habitats": [
+    "wetland"
+   ],
+   "food_cost": {
+    "fish": 1,
+    "wild": 1
+   },
+   "points": 5,
+   "nest": "cavity",
+   "egg_limit": 4,
+   "wingspan": 86,
+   "power_color": "brown",
+   "power_text": "Roll all dice not in birdfeeder. If any are [fish], cache 1 [fish] from the supply on this bird.",
+   "predator": true,
+   "flocking": false,
+   "bonus_icon": false,
+   "bonus_flags": [
+    "Falconer",
+    "Fishery Manager",
+    "Large Bird Specialist",
+    "Nest Box Builder",
+    "Wetland Scientist"
+   ]
+  },
+  {
+   "name": "Common Nighthawk",
+   "scientific": "Chordeiles minor",
+   "habitats": [
+    "forest",
+    "grassland",
+    "wetland"
+   ],
+   "food_cost": {
+    "invertebrate": 2
+   },
+   "points": 3,
+   "nest": "ground",
+   "egg_limit": 2,
+   "wingspan": 56,
+   "power_color": "brown",
+   "power_text": "If this bird is to the right of all other birds in its habitat, move it to another habitat.",
+   "predator": false,
+   "flocking": false,
+   "bonus_icon": false,
+   "bonus_flags": [
+    "Backyard Birder",
+    "Enclosure Builder",
+    "Food Web Expert"
+   ]
+  },
+  {
+   "name": "Common Raven",
+   "scientific": "Corvus corax",
+   "habitats": [
+    "forest",
+    "grassland",
+    "wetland"
+   ],
+   "food_cost": {
+    "rodent": 1,
+    "wild": 2
+   },
+   "points": 5,
+   "nest": "platform",
+   "egg_limit": 2,
+   "wingspan": 135,
+   "power_color": "brown",
+   "power_text": "Discard 1 [egg] from any of your other birds to gain 2 [wild] from the supply.",
+   "predator": false,
+   "flocking": false,
+   "bonus_icon": false,
+   "bonus_flags": [
+    "Large Bird Specialist",
+    "Platform Builder",
+    "Rodentologist"
+   ]
+  },
+  {
+   "name": "Common Yellowthroat",
+   "scientific": "Geothlypis trichas",
+   "habitats": [
+    "wetland"
+   ],
+   "food_cost": {
+    "invertebrate": 1
+   },
+   "points": 1,
+   "nest": "bowl",
+   "egg_limit": 4,
+   "wingspan": 18,
+   "power_color": "brown",
+   "power_text": "Draw 2 [card]. If you do, discard 1 [card] from your hand at the end of your turn.",
+   "predator": false,
+   "flocking": false,
+   "bonus_icon": false,
+   "bonus_flags": [
+    "Anatomist",
+    "Backyard Birder",
+    "Food Web Expert",
+    "Passerine Specialist",
+    "Photographer",
+    "Wetland Scientist",
+    "Wildlife Gardener"
+   ]
+  },
+  {
+   "name": "Cooper's Hawk",
+   "scientific": "Accipiter cooperii",
+   "habitats": [
+    "forest"
+   ],
+   "food_cost": {
+    "rodent": 1
+   },
+   "points": 3,
+   "nest": "platform",
+   "egg_limit": 2,
+   "wingspan": 79,
+   "power_color": "brown",
+   "power_text": "Look at a [card] from the deck. If less than 75cm, tuck it behind this bird. If not, discard it.",
+   "predator": true,
+   "flocking": false,
+   "bonus_icon": false,
+   "bonus_flags": [
+    "Backyard Birder",
+    "Falconer",
+    "Forester",
+    "Historian",
+    "Large Bird Specialist",
+    "Platform Builder",
+    "Rodentologist"
+   ]
+  },
+  {
+   "name": "Dark-Eyed Junco",
+   "scientific": "Junco hyemalis",
+   "habitats": [
+    "forest",
+    "grassland"
+   ],
+   "food_cost": {
+    "invertebrate": 1,
+    "seed": 1
+   },
+   "points": 3,
+   "nest": "ground",
+   "egg_limit": 3,
+   "wingspan": 23,
+   "power_color": "brown",
+   "power_text": "Tuck 1 [card] from your hand behind this bird. If you do, gain 1 [seed] from the supply.",
+   "predator": false,
+   "flocking": true,
+   "bonus_icon": false,
+   "bonus_flags": [
+    "Anatomist",
+    "Backyard Birder",
+    "Bird Counter",
+    "Bird Feeder",
+    "Enclosure Builder",
+    "Passerine Specialist"
+   ]
+  },
+  {
+   "name": "Dickcissel",
+   "scientific": "Spiza americana",
+   "habitats": [
+    "grassland"
+   ],
+   "food_cost": {
+    "invertebrate": 1,
+    "seed": 2
+   },
+   "points": 4,
+   "nest": "ground",
+   "egg_limit": 3,
+   "wingspan": 25,
+   "power_color": "brown",
+   "power_text": "Tuck 1 [card] from your hand behind this bird. If you do, you may also lay 1 [egg] on this bird.",
+   "predator": false,
+   "flocking": true,
+   "bonus_icon": false,
+   "bonus_flags": [
+    "Bird Counter",
+    "Bird Feeder",
+    "Enclosure Builder",
+    "Passerine Specialist",
+    "Prairie Manager"
+   ]
+  },
+  {
+   "name": "Double-Crested Cormorant",
+   "scientific": "Phalacrocorax auritus",
+   "habitats": [
+    "wetland"
+   ],
+   "food_cost": {
+    "fish": 1,
+    "wild": 1
+   },
+   "points": 3,
+   "nest": "platform",
+   "egg_limit": 3,
+   "wingspan": 132,
+   "power_color": "brown",
+   "power_text": "Discard 1 [fish] to tuck 2 [card] from the deck behind this bird.",
+   "predator": false,
+   "flocking": true,
+   "bonus_icon": false,
+   "bonus_flags": [
+    "Anatomist",
+    "Backyard Birder",
+    "Bird Counter",
+    "Fishery Manager",
+    "Large Bird Specialist",
+    "Platform Builder",
+    "Wetland Scientist"
+   ]
+  },
+  {
+   "name": "Downy Woodpecker",
+   "scientific": "Picoides pubescens",
+   "habitats": [
+    "forest"
+   ],
+   "food_cost": {
+    "slash": [
+     "fruit",
+     "invertebrate",
+     "seed"
+    ]
+   },
+   "points": 3,
+   "nest": "cavity",
+   "egg_limit": 2,
+   "wingspan": 30,
+   "power_color": "white",
+   "power_text": "Play an additional bird in your [forest]. Pay its normal cost.",
+   "predator": false,
+   "flocking": false,
+   "bonus_icon": false,
+   "bonus_flags": [
+    "Backyard Birder",
+    "Bird Feeder",
+    "Forester",
+    "Nest Box Builder",
+    "Passerine Specialist",
+    "Viticulturalist"
+   ]
+  },
+  {
+   "name": "Eastern Bluebird",
+   "scientific": "Sialia sialis",
+   "habitats": [
+    "grassland"
+   ],
+   "food_cost": {
+    "invertebrate": 1,
+    "fruit": 1
+   },
+   "points": 4,
+   "nest": "cavity",
+   "egg_limit": 5,
+   "wingspan": 33,
+   "power_color": "white",
+   "power_text": "Play an additional bird in your [grassland]. Pay its normal cost.",
+   "predator": false,
+   "flocking": false,
+   "bonus_icon": false,
+   "bonus_flags": [
+    "Cartographer",
+    "Nest Box Builder",
+    "Photographer",
+    "Prairie Manager",
+    "Viticulturalist"
+   ]
+  },
+  {
+   "name": "Eastern Kingbird",
+   "scientific": "Tyrannus tyrannus",
+   "habitats": [
+    "forest",
+    "grassland",
+    "wetland"
+   ],
+   "food_cost": {
+    "slash": [
+     "fruit",
+     "invertebrate"
+    ]
+   },
+   "points": 2,
+   "nest": "bowl",
+   "egg_limit": 2,
+   "wingspan": 38,
+   "power_color": "pink",
+   "power_text": "When another player plays a bird in their [forest], gain 1 [invertebrate] from the supply.",
+   "predator": false,
+   "flocking": false,
+   "bonus_icon": false,
+   "bonus_flags": [
+    "Backyard Birder",
+    "Cartographer",
+    "Viticulturalist",
+    "Wildlife Gardener"
+   ]
+  },
+  {
+   "name": "Eastern Phoebe",
+   "scientific": "Sayornis phoebe",
+   "habitats": [
+    "forest",
+    "grassland",
+    "wetland"
+   ],
+   "food_cost": {
+    "slash": [
+     "fruit",
+     "invertebrate"
+    ]
+   },
+   "points": 3,
+   "nest": "wild",
+   "egg_limit": 4,
+   "wingspan": 28,
+   "power_color": "brown",
+   "power_text": "All players gain 1 [invertebrate] from the supply.",
+   "predator": false,
+   "flocking": false,
+   "bonus_icon": false,
+   "bonus_flags": [
+    "Backyard Birder",
+    "Cartographer",
+    "Enclosure Builder",
+    "Nest Box Builder",
+    "Passerine Specialist",
+    "Platform Builder",
+    "Viticulturalist",
+    "Wildlife Gardener"
+   ]
+  },
+  {
+   "name": "Eastern Screech-Owl",
+   "scientific": "Megascops asio",
+   "habitats": [
+    "forest"
+   ],
+   "food_cost": {
+    "slash": [
+     "invertebrate",
+     "rodent"
+    ]
+   },
+   "points": 4,
+   "nest": "cavity",
+   "egg_limit": 2,
+   "wingspan": 51,
+   "power_color": "brown",
+   "power_text": "Roll all dice not in birdfeeder. If any are [rodent], cache 1 [rodent] from the supply on this bird.",
+   "predator": true,
+   "flocking": false,
+   "bonus_icon": false,
+   "bonus_flags": [
+    "Cartographer",
+    "Falconer",
+    "Forester",
+    "Nest Box Builder",
+    "Rodentologist"
+   ]
+  },
+  {
+   "name": "Ferruginous Hawk",
+   "scientific": "Buteo regalis",
+   "habitats": [
+    "grassland"
+   ],
+   "food_cost": {
+    "rodent": 2
+   },
+   "points": 6,
+   "nest": "platform",
+   "egg_limit": 2,
+   "wingspan": 142,
+   "power_color": "brown",
+   "power_text": "Roll all dice not in birdfeeder. If any are [rodent], cache 1 [rodent] from the supply on this bird.",
+   "predator": true,
+   "flocking": false,
+   "bonus_icon": false,
+   "bonus_flags": [
+    "Falconer",
+    "Large Bird Specialist",
+    "Photographer",
+    "Platform Builder",
+    "Prairie Manager",
+    "Rodentologist"
+   ]
+  },
+  {
+   "name": "Fish Crow",
+   "scientific": "Corvus ossifragus",
+   "habitats": [
+    "forest",
+    "grassland",
+    "wetland"
+   ],
+   "food_cost": {
+    "fish": 1,
+    "wild": 1
+   },
+   "points": 6,
+   "nest": "platform",
+   "egg_limit": 2,
+   "wingspan": 91,
+   "power_color": "brown",
+   "power_text": "Discard 1 [egg] from any of your other birds to gain 1 [wild] from the supply.",
+   "predator": false,
+   "flocking": false,
+   "bonus_icon": false,
+   "bonus_flags": [
+    "Fishery Manager",
+    "Large Bird Specialist",
+    "Platform Builder"
+   ]
+  },
+  {
+   "name": "Forster's Tern",
+   "scientific": "Sterna forsteri",
+   "habitats": [
+    "wetland"
+   ],
+   "food_cost": {
+    "slash": [
+     "fish",
+     "invertebrate"
+    ]
+   },
+   "points": 4,
+   "nest": "wild",
+   "egg_limit": 2,
+   "wingspan": 79,
+   "power_color": "brown",
+   "power_text": "Draw 1 [card]. If you do, discard 1 [card] from your hand at the end of your turn.",
+   "predator": false,
+   "flocking": false,
+   "bonus_icon": false,
+   "bonus_flags": [
+    "Enclosure Builder",
+    "Fishery Manager",
+    "Historian",
+    "Large Bird Specialist",
+    "Nest Box Builder",
+    "Platform Builder",
+    "Wetland Scientist",
+    "Wildlife Gardener"
+   ]
+  },
+  {
+   "name": "Franklin's Gull",
+   "scientific": "Leucophaeus pipixcan",
+   "habitats": [
+    "grassland",
+    "wetland"
+   ],
+   "food_cost": {
+    "fish": 1,
+    "wild": 1
+   },
+   "points": 3,
+   "nest": "wild",
+   "egg_limit": 2,
+   "wingspan": 91,
+   "power_color": "brown",
+   "power_text": "Discard 1 [egg] to draw 2 [card].",
+   "predator": false,
+   "flocking": false,
+   "bonus_icon": false,
+   "bonus_flags": [
+    "Backyard Birder",
+    "Enclosure Builder",
+    "Fishery Manager",
+    "Historian",
+    "Large Bird Specialist",
+    "Nest Box Builder",
+    "Platform Builder",
+    "Wildlife Gardener"
+   ]
+  },
+  {
+   "name": "Golden Eagle",
+   "scientific": "Aquila chrysaetos",
+   "habitats": [
+    "grassland",
+    "wetland"
+   ],
+   "food_cost": {
+    "rodent": 3
+   },
+   "points": 8,
+   "nest": "platform",
+   "egg_limit": 1,
+   "wingspan": 201,
+   "power_color": "brown",
+   "power_text": "Look at a [card] from the deck. If less than 100cm, tuck it behind this bird. If not, discard it.",
+   "predator": true,
+   "flocking": false,
+   "bonus_icon": false,
+   "bonus_flags": [
+    "Falconer",
+    "Large Bird Specialist",
+    "Photographer",
+    "Platform Builder",
+    "Rodentologist"
+   ]
+  },
+  {
+   "name": "Grasshopper Sparrow",
+   "scientific": "Ammodramus savannarum",
+   "habitats": [
+    "grassland"
+   ],
+   "food_cost": {
+    "slash": [
+     "invertebrate",
+     "seed"
+    ]
+   },
+   "points": 2,
+   "nest": "ground",
+   "egg_limit": 2,
+   "wingspan": 20,
+   "power_color": "brown",
+   "power_text": "Lay 1 [egg] on any bird.",
+   "predator": false,
+   "flocking": false,
+   "bonus_icon": false,
+   "bonus_flags": [
+    "Backyard Birder",
+    "Bird Feeder",
+    "Enclosure Builder",
+    "Passerine Specialist",
+    "Prairie Manager"
+   ]
+  },
+  {
+   "name": "Gray Catbird",
+   "scientific": "Dumetella carolinensis",
+   "habitats": [
+    "forest",
+    "grassland",
+    "wetland"
+   ],
+   "food_cost": {
+    "invertebrate": 1,
+    "fruit": 2
+   },
+   "points": 5,
+   "nest": "bowl",
+   "egg_limit": 3,
+   "wingspan": 28,
+   "power_color": "brown",
+   "power_text": "Repeat a brown power on another bird in this habitat.",
+   "predator": false,
+   "flocking": false,
+   "bonus_icon": false,
+   "bonus_flags": [
+    "Passerine Specialist",
+    "Photographer",
+    "Viticulturalist",
+    "Wildlife Gardener"
+   ]
+  },
+  {
+   "name": "Great Blue Heron",
+   "scientific": "Ardea herodias",
+   "habitats": [
+    "wetland"
+   ],
+   "food_cost": {
+    "invertebrate": 1,
+    "fish": 1
+   },
+   "points": 5,
+   "nest": "platform",
+   "egg_limit": 2,
+   "wingspan": 183,
+   "power_color": "white",
+   "power_text": "Play an additional bird in your [wetland]. Pay its normal cost.",
+   "predator": false,
+   "flocking": false,
+   "bonus_icon": false,
+   "bonus_flags": [
+    "Fishery Manager",
+    "Large Bird Specialist",
+    "Photographer",
+    "Platform Builder",
+    "Wetland Scientist"
+   ]
+  },
+  {
+   "name": "Great Crested Flycatcher",
+   "scientific": "Myiarchus crinitus",
+   "habitats": [
+    "forest"
+   ],
+   "food_cost": {
+    "invertebrate": 1,
+    "fruit": 1
+   },
+   "points": 5,
+   "nest": "cavity",
+   "egg_limit": 3,
+   "wingspan": 33,
+   "power_color": "brown",
+   "power_text": "Gain 1 [invertebrate] from the birdfeeder, if available.",
+   "predator": false,
+   "flocking": false,
+   "bonus_icon": false,
+   "bonus_flags": [
+    "Anatomist",
+    "Forester",
+    "Nest Box Builder",
+    "Viticulturalist"
+   ]
+  },
+  {
+   "name": "Great Egret",
+   "scientific": "Ardea alba",
+   "habitats": [
+    "wetland"
+   ],
+   "food_cost": {
+    "fish": 2,
+    "rodent": 1
+   },
+   "points": 7,
+   "nest": "platform",
+   "egg_limit": 3,
+   "wingspan": 130,
+   "power_color": "white",
+   "power_text": "Play an additional bird in your [wetland]. Pay its normal cost.",
+   "predator": false,
+   "flocking": false,
+   "bonus_icon": false,
+   "bonus_flags": [
+    "Fishery Manager",
+    "Large Bird Specialist",
+    "Platform Builder",
+    "Rodentologist",
+    "Wetland Scientist"
+   ]
+  },
+  {
+   "name": "Great Horned Owl",
+   "scientific": "Bubo virginianus",
+   "habitats": [
+    "forest"
+   ],
+   "food_cost": {
+    "rodent": 3
+   },
+   "points": 8,
+   "nest": "platform",
+   "egg_limit": 2,
+   "wingspan": 112,
+   "power_color": "brown",
+   "power_text": "Look at a [card] from the deck. If less than 100cm, tuck it behind this bird. If not, discard it.",
+   "predator": true,
+   "flocking": false,
+   "bonus_icon": false,
+   "bonus_flags": [
+    "Falconer",
+    "Forester",
+    "Large Bird Specialist",
+    "Platform Builder",
+    "Rodentologist"
+   ]
+  },
+  {
+   "name": "Greater Prairie-Chicken",
+   "scientific": "Tympanuchus cupido",
+   "habitats": [
+    "grassland"
+   ],
+   "food_cost": {
+    "invertebrate": 1,
+    "seed": 2
+   },
+   "points": 5,
+   "nest": "ground",
+   "egg_limit": 4,
+   "wingspan": 71,
+   "power_color": "white",
+   "power_text": "Draw 2 new bonus cards and keep 1.",
+   "predator": false,
+   "flocking": false,
+   "bonus_icon": true,
+   "bonus_flags": [
+    "Bird Feeder",
+    "Cartographer",
+    "Enclosure Builder",
+    "Large Bird Specialist",
+    "Prairie Manager"
+   ]
+  },
+  {
+   "name": "Greater Roadrunner",
+   "scientific": "Geococcyx californianus",
+   "habitats": [
+    "grassland"
+   ],
+   "food_cost": {
+    "invertebrate": 1,
+    "rodent": 1,
+    "wild": 1
+   },
+   "points": 7,
+   "nest": "platform",
+   "egg_limit": 2,
+   "wingspan": 56,
+   "power_color": "brown",
+   "power_text": "Look at a [card] from the deck. If less than 50cm, tuck it behind this bird. If not, discard it.",
+   "predator": true,
+   "flocking": false,
+   "bonus_icon": false,
+   "bonus_flags": [
+    "Falconer",
+    "Platform Builder",
+    "Prairie Manager",
+    "Rodentologist"
+   ]
+  },
+  {
+   "name": "Green Heron",
+   "scientific": "Butorides virescens",
+   "habitats": [
+    "wetland"
+   ],
+   "food_cost": {
+    "slash": [
+     "fish",
+     "invertebrate"
+    ]
+   },
+   "points": 4,
+   "nest": "platform",
+   "egg_limit": 3,
+   "wingspan": 66,
+   "power_color": "brown",
+   "power_text": "Trade 1 [wild] for any other type from the supply.",
+   "predator": false,
+   "flocking": false,
+   "bonus_icon": false,
+   "bonus_flags": [
+    "Fishery Manager",
+    "Large Bird Specialist",
+    "Photographer",
+    "Platform Builder",
+    "Wetland Scientist"
+   ]
+  },
+  {
+   "name": "Hermit Thrush",
+   "scientific": "Catharus guttatus",
+   "habitats": [
+    "forest"
+   ],
+   "food_cost": {
+    "invertebrate": 1,
+    "fruit": 2
+   },
+   "points": 7,
+   "nest": "wild",
+   "egg_limit": 2,
+   "wingspan": 30,
+   "power_color": "brown",
+   "power_text": "Player(s) with the fewest birds in their [forest] gain 1 [die] from birdfeeder.",
+   "predator": false,
+   "flocking": false,
+   "bonus_icon": false,
+   "bonus_flags": [
+    "Enclosure Builder",
+    "Forester",
+    "Nest Box Builder",
+    "Passerine Specialist",
+    "Platform Builder",
+    "Viticulturalist",
+    "Wildlife Gardener"
+   ]
+  },
+  {
+   "name": "Hooded Merganser",
+   "scientific": "Lophodytes cucullatus",
+   "habitats": [
+    "wetland"
+   ],
+   "food_cost": {
+    "invertebrate": 1,
+    "fish": 1
+   },
+   "points": 5,
+   "nest": "cavity",
+   "egg_limit": 4,
+   "wingspan": 61,
+   "power_color": "brown",
+   "power_text": "Repeat 1 [predator] power in this habitat.",
+   "predator": false,
+   "flocking": false,
+   "bonus_icon": false,
+   "bonus_flags": [
+    "Fishery Manager",
+    "Nest Box Builder",
+    "Wetland Scientist"
+   ]
+  },
+  {
+   "name": "Hooded Warbler",
+   "scientific": "Setophaga citrina",
+   "habitats": [
+    "forest"
+   ],
+   "food_cost": {
+    "invertebrate": 2
+   },
+   "points": 7,
+   "nest": "bowl",
+   "egg_limit": 3,
+   "wingspan": 18,
+   "power_color": "none",
+   "power_text": null,
+   "predator": false,
+   "flocking": false,
+   "bonus_icon": false,
+   "bonus_flags": [
+    "Food Web Expert",
+    "Forester",
+    "Passerine Specialist",
+    "Wildlife Gardener"
+   ]
+  },
+  {
+   "name": "Horned Lark",
+   "scientific": "Eremophila alpestris",
+   "habitats": [
+    "grassland"
+   ],
+   "food_cost": {
+    "invertebrate": 1,
+    "seed": 1
+   },
+   "points": 5,
+   "nest": "ground",
+   "egg_limit": 4,
+   "wingspan": 30,
+   "power_color": "pink",
+   "power_text": "When another player plays a bird in their [grassland], tuck 1 [card] from your hand behind this bird.",
+   "predator": false,
+   "flocking": true,
+   "bonus_icon": false,
+   "bonus_flags": [
+    "Bird Counter",
+    "Bird Feeder",
+    "Enclosure Builder",
+    "Passerine Specialist",
+    "Prairie Manager"
+   ]
+  },
+  {
+   "name": "House Finch",
+   "scientific": "Haemorhous mexicanus",
+   "habitats": [
+    "forest",
+    "grassland",
+    "wetland"
+   ],
+   "food_cost": {
+    "seed": 1,
+    "fruit": 1
+   },
+   "points": 3,
+   "nest": "bowl",
+   "egg_limit": 6,
+   "wingspan": 25,
+   "power_color": "brown",
+   "power_text": "Tuck 1 [card] from your hand behind this bird. If you do, draw 1 [card].",
+   "predator": false,
+   "flocking": true,
+   "bonus_icon": false,
+   "bonus_flags": [
+    "Backyard Birder",
+    "Bird Counter",
+    "Bird Feeder",
+    "Passerine Specialist",
+    "Viticulturalist",
+    "Wildlife Gardener"
+   ]
+  },
+  {
+   "name": "House Wren",
+   "scientific": "Troglodytes aedon",
+   "habitats": [
+    "forest",
+    "grassland"
+   ],
+   "food_cost": {
+    "invertebrate": 1
+   },
+   "points": 1,
+   "nest": "cavity",
+   "egg_limit": 5,
+   "wingspan": 15,
+   "power_color": "white",
+   "power_text": "Play an additional bird in this bird's habitat. Pay its normal cost.",
+   "predator": false,
+   "flocking": false,
+   "bonus_icon": false,
+   "bonus_flags": [
+    "Backyard Birder",
+    "Food Web Expert",
+    "Nest Box Builder",
+    "Passerine Specialist"
+   ]
+  },
+  {
+   "name": "Inca Dove",
+   "scientific": "Columbina inca",
+   "habitats": [
+    "grassland"
+   ],
+   "food_cost": {
+    "seed": 2
+   },
+   "points": 2,
+   "nest": "platform",
+   "egg_limit": 4,
+   "wingspan": 28,
+   "power_color": "white",
+   "power_text": "Lay 1 [egg] on each of your birds with a [platform] nest.",
+   "predator": false,
+   "flocking": false,
+   "bonus_icon": false,
+   "bonus_flags": [
+    "Backyard Birder",
+    "Bird Feeder",
+    "Cartographer",
+    "Passerine Specialist",
+    "Platform Builder",
+    "Prairie Manager"
+   ]
+  },
+  {
+   "name": "Indigo Bunting",
+   "scientific": "Passerina cyanea",
+   "habitats": [
+    "forest",
+    "grassland"
+   ],
+   "food_cost": {
+    "invertebrate": 1,
+    "seed": 1,
+    "fruit": 1
+   },
+   "points": 5,
+   "nest": "bowl",
+   "egg_limit": 3,
+   "wingspan": 20,
+   "power_color": "brown",
+   "power_text": "Gain 1 [invertebrate] or [fruit] from the birdfeeder, if available.",
+   "predator": false,
+   "flocking": false,
+   "bonus_icon": false,
+   "bonus_flags": [
+    "Bird Feeder",
+    "Passerine Specialist",
+    "Photographer",
+    "Viticulturalist",
+    "Wildlife Gardener"
+   ]
+  },
+  {
+   "name": "Juniper Titmouse",
+   "scientific": "Baeolophus ridgwayi",
+   "habitats": [
+    "forest"
+   ],
+   "food_cost": {
+    "invertebrate": 1,
+    "seed": 1
+   },
+   "points": 4,
+   "nest": "cavity",
+   "egg_limit": 3,
+   "wingspan": 23,
+   "power_color": "brown",
+   "power_text": "Cache 1 [seed] from the supply on this bird.",
+   "predator": false,
+   "flocking": false,
+   "bonus_icon": false,
+   "bonus_flags": [
+    "Bird Feeder",
+    "Forester",
+    "Nest Box Builder",
+    "Passerine Specialist"
+   ]
+  },
+  {
+   "name": "Killdeer",
+   "scientific": "Charadrius vociferus",
+   "habitats": [
+    "grassland",
+    "wetland"
+   ],
+   "food_cost": {
+    "slash": [
+     "invertebrate",
+     "seed"
+    ]
+   },
+   "points": 1,
+   "nest": "ground",
+   "egg_limit": 3,
+   "wingspan": 46,
+   "power_color": "brown",
+   "power_text": "Discard 1 [egg] to draw 2 [card].",
+   "predator": false,
+   "flocking": false,
+   "bonus_icon": false,
+   "bonus_flags": [
+    "Backyard Birder",
+    "Bird Feeder",
+    "Enclosure Builder"
+   ]
+  },
+  {
+   "name": "King Rail",
+   "scientific": "Rallus elegans",
+   "habitats": [
+    "wetland"
+   ],
+   "food_cost": {
+    "invertebrate": 1,
+    "fish": 1,
+    "wild": 1
+   },
+   "points": 4,
+   "nest": "platform",
+   "egg_limit": 6,
+   "wingspan": 51,
+   "power_color": "white",
+   "power_text": "Draw 2 new bonus cards and keep 1.",
+   "predator": false,
+   "flocking": false,
+   "bonus_icon": true,
+   "bonus_flags": [
+    "Fishery Manager",
+    "Platform Builder",
+    "Wetland Scientist"
+   ]
+  },
+  {
+   "name": "Lazuli Bunting",
+   "scientific": "Passerina amoena",
+   "habitats": [
+    "grassland"
+   ],
+   "food_cost": {
+    "invertebrate": 1,
+    "seed": 1,
+    "fruit": 1
+   },
+   "points": 4,
+   "nest": "bowl",
+   "egg_limit": 4,
+   "wingspan": 23,
+   "power_color": "brown",
+   "power_text": "All players lay 1 [egg] on any 1 [bowl] bird. You may lay 1 [egg] on 1 additional [bowl] bird.",
+   "predator": false,
+   "flocking": false,
+   "bonus_icon": false,
+   "bonus_flags": [
+    "Bird Feeder",
+    "Passerine Specialist",
+    "Photographer",
+    "Prairie Manager",
+    "Viticulturalist",
+    "Wildlife Gardener"
+   ]
+  },
+  {
+   "name": "Lincoln's Sparrow",
+   "scientific": "Melospiza lincolnii",
+   "habitats": [
+    "forest",
+    "grassland",
+    "wetland"
+   ],
+   "food_cost": {
+    "invertebrate": 1,
+    "seed": 1
+   },
+   "points": 3,
+   "nest": "ground",
+   "egg_limit": 2,
+   "wingspan": 20,
+   "power_color": "brown",
+   "power_text": "If this bird is to the right of all other birds in its habitat, move it to another habitat.",
+   "predator": false,
+   "flocking": false,
+   "bonus_icon": false,
+   "bonus_flags": [
+    "Backyard Birder",
+    "Bird Feeder",
+    "Enclosure Builder",
+    "Historian",
+    "Passerine Specialist"
+   ]
+  },
+  {
+   "name": "Loggerhead Shrike",
+   "scientific": "Lanius ludovicianus",
+   "habitats": [
+    "grassland",
+    "wetland"
+   ],
+   "food_cost": {
+    "invertebrate": 1,
+    "rodent": 1
+   },
+   "points": 3,
+   "nest": "bowl",
+   "egg_limit": 4,
+   "wingspan": 30,
+   "power_color": "pink",
+   "power_text": "When another player takes the \u201cgain food\u201d action, if they gain any number of [rodent], cache 1 [rodent] from the supply on this bird.",
+   "predator": false,
+   "flocking": false,
+   "bonus_icon": false,
+   "bonus_flags": [
+    "Anatomist",
+    "Backyard Birder",
+    "Passerine Specialist",
+    "Rodentologist",
+    "Wildlife Gardener"
+   ]
+  },
+  {
+   "name": "Mallard",
+   "scientific": "Anas platyrhynchos",
+   "habitats": [
+    "wetland"
+   ],
+   "food_cost": {
+    "slash": [
+     "invertebrate",
+     "seed"
+    ]
+   },
+   "points": 0,
+   "nest": "ground",
+   "egg_limit": 4,
+   "wingspan": 89,
+   "power_color": "brown",
+   "power_text": "Draw 1 [card].",
+   "predator": false,
+   "flocking": false,
+   "bonus_icon": false,
+   "bonus_flags": [
+    "Backyard Birder",
+    "Bird Feeder",
+    "Enclosure Builder",
+    "Large Bird Specialist",
+    "Wetland Scientist"
+   ]
+  },
+  {
+   "name": "Mississippi Kite",
+   "scientific": "Ictinia mississippiensis",
+   "habitats": [
+    "forest",
+    "grassland"
+   ],
+   "food_cost": {
+    "slash": [
+     "invertebrate",
+     "rodent"
+    ]
+   },
+   "points": 4,
+   "nest": "platform",
+   "egg_limit": 1,
+   "wingspan": 79,
+   "power_color": "brown",
+   "power_text": "Roll all dice not in birdfeeder. If any are [rodent], cache 1 [rodent] from the supply on this bird.",
+   "predator": true,
+   "flocking": false,
+   "bonus_icon": false,
+   "bonus_flags": [
+    "Cartographer",
+    "Falconer",
+    "Large Bird Specialist",
+    "Platform Builder",
+    "Rodentologist"
+   ]
+  },
+  {
+   "name": "Mountain Bluebird",
+   "scientific": "Sialia currucoides",
+   "habitats": [
+    "grassland"
+   ],
+   "food_cost": {
+    "invertebrate": 1,
+    "fruit": 1
+   },
+   "points": 4,
+   "nest": "cavity",
+   "egg_limit": 5,
+   "wingspan": 36,
+   "power_color": "white",
+   "power_text": "Play an additional bird in your [grassland]. Pay its normal cost.",
+   "predator": false,
+   "flocking": false,
+   "bonus_icon": false,
+   "bonus_flags": [
+    "Cartographer",
+    "Nest Box Builder",
+    "Photographer",
+    "Prairie Manager",
+    "Viticulturalist"
+   ]
+  },
+  {
+   "name": "Mountain Chickadee",
+   "scientific": "Poecile gambeli",
+   "habitats": [
+    "forest"
+   ],
+   "food_cost": {
+    "slash": [
+     "invertebrate",
+     "seed"
+    ]
+   },
+   "points": 2,
+   "nest": "cavity",
+   "egg_limit": 3,
+   "wingspan": 23,
+   "power_color": "brown",
+   "power_text": "Cache 1 [seed] from the supply on this bird.",
+   "predator": false,
+   "flocking": false,
+   "bonus_icon": false,
+   "bonus_flags": [
+    "Backyard Birder",
+    "Bird Feeder",
+    "Cartographer",
+    "Forester",
+    "Nest Box Builder",
+    "Passerine Specialist"
+   ]
+  },
+  {
+   "name": "Mourning Dove",
+   "scientific": "Zenaida macroura",
+   "habitats": [
+    "forest",
+    "grassland",
+    "wetland"
+   ],
+   "food_cost": {
+    "seed": 1
+   },
+   "points": 0,
+   "nest": "platform",
+   "egg_limit": 5,
+   "wingspan": 46,
+   "power_color": "brown",
+   "power_text": "Lay 1 [egg] on this bird.",
+   "predator": false,
+   "flocking": false,
+   "bonus_icon": false,
+   "bonus_flags": [
+    "Backyard Birder",
+    "Bird Feeder",
+    "Platform Builder"
+   ]
+  },
+  {
+   "name": "Northern Bobwhite",
+   "scientific": "Colinus virginianus",
+   "habitats": [
+    "grassland"
+   ],
+   "food_cost": {
+    "seed": 3
+   },
+   "points": 5,
+   "nest": "ground",
+   "egg_limit": 6,
+   "wingspan": 33,
+   "power_color": "brown",
+   "power_text": "Lay 1 [egg] on this bird.",
+   "predator": false,
+   "flocking": false,
+   "bonus_icon": false,
+   "bonus_flags": [
+    "Bird Feeder",
+    "Cartographer",
+    "Enclosure Builder",
+    "Photographer",
+    "Prairie Manager"
+   ]
+  },
+  {
+   "name": "Northern Cardinal",
+   "scientific": "Cardinalis cardinalis",
+   "habitats": [
+    "forest"
+   ],
+   "food_cost": {
+    "seed": 1,
+    "fruit": 1
+   },
+   "points": 3,
+   "nest": "bowl",
+   "egg_limit": 5,
+   "wingspan": 30,
+   "power_color": "brown",
+   "power_text": "Gain 1 [fruit] from the supply.",
+   "predator": false,
+   "flocking": false,
+   "bonus_icon": false,
+   "bonus_flags": [
+    "Backyard Birder",
+    "Bird Feeder",
+    "Cartographer",
+    "Forester",
+    "Passerine Specialist",
+    "Viticulturalist",
+    "Wildlife Gardener"
+   ]
+  },
+  {
+   "name": "Northern Flicker",
+   "scientific": "Colaptes auratus",
+   "habitats": [
+    "forest",
+    "grassland"
+   ],
+   "food_cost": {
+    "slash": [
+     "fruit",
+     "invertebrate",
+     "seed"
+    ]
+   },
+   "points": 2,
+   "nest": "cavity",
+   "egg_limit": 4,
+   "wingspan": 51,
+   "power_color": "white",
+   "power_text": "Gain all [invertebrate] that are in the birdfeeder.",
+   "predator": false,
+   "flocking": false,
+   "bonus_icon": false,
+   "bonus_flags": [
+    "Backyard Birder",
+    "Bird Feeder",
+    "Cartographer",
+    "Nest Box Builder",
+    "Viticulturalist"
+   ]
+  },
+  {
+   "name": "Northern Harrier",
+   "scientific": "Circus hudsonius",
+   "habitats": [
+    "grassland",
+    "wetland"
+   ],
+   "food_cost": {
+    "rodent": 1
+   },
+   "points": 3,
+   "nest": "platform",
+   "egg_limit": 2,
+   "wingspan": 109,
+   "power_color": "brown",
+   "power_text": "Look at a [card] from the deck. If less than 75cm, tuck it behind this bird. If not, discard it.",
+   "predator": true,
+   "flocking": false,
+   "bonus_icon": false,
+   "bonus_flags": [
+    "Backyard Birder",
+    "Cartographer",
+    "Falconer",
+    "Large Bird Specialist",
+    "Platform Builder",
+    "Rodentologist"
+   ]
+  },
+  {
+   "name": "Northern Mockingbird",
+   "scientific": "Mimus polyglottos",
+   "habitats": [
+    "forest",
+    "grassland",
+    "wetland"
+   ],
+   "food_cost": {
+    "invertebrate": 1,
+    "fruit": 1
+   },
+   "points": 2,
+   "nest": "bowl",
+   "egg_limit": 4,
+   "wingspan": 36,
+   "power_color": "brown",
+   "power_text": "Repeat a brown power on another bird in this habitat.",
+   "predator": false,
+   "flocking": false,
+   "bonus_icon": false,
+   "bonus_flags": [
+    "Backyard Birder",
+    "Cartographer",
+    "Viticulturalist",
+    "Wildlife Gardener"
+   ]
+  },
+  {
+   "name": "Northern Shoveler",
+   "scientific": "Spatula clypeata",
+   "habitats": [
+    "wetland"
+   ],
+   "food_cost": {
+    "invertebrate": 1,
+    "seed": 2
+   },
+   "points": 7,
+   "nest": "ground",
+   "egg_limit": 4,
+   "wingspan": 76,
+   "power_color": "brown",
+   "power_text": "All players draw 1 [card] from the deck.",
+   "predator": false,
+   "flocking": false,
+   "bonus_icon": false,
+   "bonus_flags": [
+    "Bird Feeder",
+    "Cartographer",
+    "Enclosure Builder",
+    "Large Bird Specialist",
+    "Wetland Scientist"
+   ]
+  },
+  {
+   "name": "Osprey",
+   "scientific": "Pandion haliaetus",
+   "habitats": [
+    "wetland"
+   ],
+   "food_cost": {
+    "fish": 1
+   },
+   "points": 5,
+   "nest": "platform",
+   "egg_limit": 2,
+   "wingspan": 160,
+   "power_color": "brown",
+   "power_text": "All players gain 1 [fish] from the supply.",
+   "predator": false,
+   "flocking": false,
+   "bonus_icon": false,
+   "bonus_flags": [
+    "Fishery Manager",
+    "Large Bird Specialist",
+    "Platform Builder",
+    "Wetland Scientist"
+   ]
+  },
+  {
+   "name": "Painted Bunting",
+   "scientific": "Passerina ciris",
+   "habitats": [
+    "grassland"
+   ],
+   "food_cost": {
+    "invertebrate": 1,
+    "seed": 2
+   },
+   "points": 5,
+   "nest": "bowl",
+   "egg_limit": 4,
+   "wingspan": 23,
+   "power_color": "white",
+   "power_text": "Draw 2 new bonus cards and keep 1.",
+   "predator": false,
+   "flocking": false,
+   "bonus_icon": true,
+   "bonus_flags": [
+    "Bird Feeder",
+    "Passerine Specialist",
+    "Prairie Manager",
+    "Wildlife Gardener"
+   ]
+  },
+  {
+   "name": "Peregrine Falcon",
+   "scientific": "Falco peregrinus",
+   "habitats": [
+    "grassland",
+    "wetland"
+   ],
+   "food_cost": {
+    "rodent": 2
+   },
+   "points": 5,
+   "nest": "platform",
+   "egg_limit": 2,
+   "wingspan": 104,
+   "power_color": "brown",
+   "power_text": "Look at a [card] from the deck. If less than 100cm, tuck it behind this bird. If not, discard it.",
+   "predator": true,
+   "flocking": false,
+   "bonus_icon": false,
+   "bonus_flags": [
+    "Falconer",
+    "Large Bird Specialist",
+    "Platform Builder",
+    "Rodentologist"
+   ]
+  },
+  {
+   "name": "Pied-Billed Grebe",
+   "scientific": "Podilymbus podiceps",
+   "habitats": [
+    "wetland"
+   ],
+   "food_cost": {
+    "slash": [
+     "fish",
+     "invertebrate"
+    ]
+   },
+   "points": 0,
+   "nest": "platform",
+   "egg_limit": 4,
+   "wingspan": 41,
+   "power_color": "brown",
+   "power_text": "Draw 2 [card]. If you do, discard 1 [card] from your hand at the end of your turn.",
+   "predator": false,
+   "flocking": false,
+   "bonus_icon": false,
+   "bonus_flags": [
+    "Anatomist",
+    "Backyard Birder",
+    "Fishery Manager",
+    "Platform Builder",
+    "Wetland Scientist"
+   ]
+  },
+  {
+   "name": "Pileated Woodpecker",
+   "scientific": "Dryocopus pileatus",
+   "habitats": [
+    "forest"
+   ],
+   "food_cost": {
+    "invertebrate": 1,
+    "fruit": 1
+   },
+   "points": 4,
+   "nest": "cavity",
+   "egg_limit": 2,
+   "wingspan": 74,
+   "power_color": "brown",
+   "power_text": "All players lay 1 [egg] on any 1 [cavity] bird. You may lay 1 [egg] on 1 additional [cavity] bird.",
+   "predator": false,
+   "flocking": false,
+   "bonus_icon": false,
+   "bonus_flags": [
+    "Forester",
+    "Large Bird Specialist",
+    "Nest Box Builder",
+    "Viticulturalist"
+   ]
+  },
+  {
+   "name": "Pine Siskin",
+   "scientific": "Spinus pinus",
+   "habitats": [
+    "forest"
+   ],
+   "food_cost": {
+    "seed": 2
+   },
+   "points": 3,
+   "nest": "bowl",
+   "egg_limit": 2,
+   "wingspan": 23,
+   "power_color": "brown",
+   "power_text": "Tuck 1 [card] from your hand behind this bird. If you do, gain 1 [seed] from the supply.",
+   "predator": false,
+   "flocking": true,
+   "bonus_icon": false,
+   "bonus_flags": [
+    "Backyard Birder",
+    "Bird Counter",
+    "Bird Feeder",
+    "Forester",
+    "Passerine Specialist",
+    "Wildlife Gardener"
+   ]
+  },
+  {
+   "name": "Prothonotary Warbler",
+   "scientific": "Protonotaria citrea",
+   "habitats": [
+    "forest",
+    "wetland"
+   ],
+   "food_cost": {
+    "invertebrate": 2,
+    "seed": 1
+   },
+   "points": 8,
+   "nest": "cavity",
+   "egg_limit": 4,
+   "wingspan": 23,
+   "power_color": "none",
+   "power_text": null,
+   "predator": false,
+   "flocking": false,
+   "bonus_icon": false,
+   "bonus_flags": [
+    "Bird Feeder",
+    "Nest Box Builder",
+    "Passerine Specialist"
+   ]
+  },
+  {
+   "name": "Purple Gallinule",
+   "scientific": "Porphyrio martinicus",
+   "habitats": [
+    "wetland"
+   ],
+   "food_cost": {
+    "seed": 1,
+    "fruit": 1,
+    "wild": 1
+   },
+   "points": 7,
+   "nest": "platform",
+   "egg_limit": 4,
+   "wingspan": 56,
+   "power_color": "brown",
+   "power_text": "All players draw 1 [card] from the deck.",
+   "predator": false,
+   "flocking": false,
+   "bonus_icon": false,
+   "bonus_flags": [
+    "Bird Feeder",
+    "Photographer",
+    "Platform Builder",
+    "Viticulturalist",
+    "Wetland Scientist"
+   ]
+  },
+  {
+   "name": "Purple Martin",
+   "scientific": "Progne subis",
+   "habitats": [
+    "grassland",
+    "wetland"
+   ],
+   "food_cost": {
+    "invertebrate": 1
+   },
+   "points": 2,
+   "nest": "cavity",
+   "egg_limit": 3,
+   "wingspan": 46,
+   "power_color": "brown",
+   "power_text": "Tuck 1 [card] from your hand behind this bird. If you do, draw 1 [card].",
+   "predator": false,
+   "flocking": true,
+   "bonus_icon": false,
+   "bonus_flags": [
+    "Backyard Birder",
+    "Bird Counter",
+    "Food Web Expert",
+    "Nest Box Builder",
+    "Photographer"
+   ]
+  },
+  {
+   "name": "Pygmy Nuthatch",
+   "scientific": "Sitta pygmaea",
+   "habitats": [
+    "forest"
+   ],
+   "food_cost": {
+    "invertebrate": 1,
+    "seed": 1
+   },
+   "points": 2,
+   "nest": "cavity",
+   "egg_limit": 4,
+   "wingspan": 20,
+   "power_color": "brown",
+   "power_text": "Tuck 1 [card] from your hand behind this bird. If you do, gain 1 [invertebrate] or [seed] from the supply.",
+   "predator": false,
+   "flocking": true,
+   "bonus_icon": false,
+   "bonus_flags": [
+    "Backyard Birder",
+    "Bird Counter",
+    "Bird Feeder",
+    "Forester",
+    "Nest Box Builder",
+    "Passerine Specialist"
+   ]
+  },
+  {
+   "name": "Red Crossbill",
+   "scientific": "Loxia curvirostra",
+   "habitats": [
+    "forest"
+   ],
+   "food_cost": {
+    "seed": 2
+   },
+   "points": 6,
+   "nest": "bowl",
+   "egg_limit": 2,
+   "wingspan": 28,
+   "power_color": "brown",
+   "power_text": "All players gain 1 [seed] from the supply.",
+   "predator": false,
+   "flocking": false,
+   "bonus_icon": false,
+   "bonus_flags": [
+    "Anatomist",
+    "Bird Feeder",
+    "Forester",
+    "Passerine Specialist",
+    "Photographer",
+    "Wildlife Gardener"
+   ]
+  },
+  {
+   "name": "Red-Bellied Woodpecker",
+   "scientific": "Melanerpes carolinus",
+   "habitats": [
+    "forest"
+   ],
+   "food_cost": {
+    "slash": [
+     "invertebrate",
+     "seed"
+    ]
+   },
+   "points": 1,
+   "nest": "cavity",
+   "egg_limit": 3,
+   "wingspan": 41,
+   "power_color": "brown",
+   "power_text": "Gain 1 [seed] from the birdfeeder, if available. You may cache it on this bird.",
+   "predator": false,
+   "flocking": false,
+   "bonus_icon": false,
+   "bonus_flags": [
+    "Anatomist",
+    "Backyard Birder",
+    "Bird Feeder",
+    "Forester",
+    "Nest Box Builder",
+    "Photographer"
+   ]
+  },
+  {
+   "name": "Red-Breasted Nuthatch",
+   "scientific": "Sitta canadensis",
+   "habitats": [
+    "forest"
+   ],
+   "food_cost": {
+    "slash": [
+     "invertebrate",
+     "seed"
+    ]
+   },
+   "points": 2,
+   "nest": "cavity",
+   "egg_limit": 3,
+   "wingspan": 23,
+   "power_color": "brown",
+   "power_text": "Cache 1 [seed] from the supply on this bird.",
+   "predator": false,
+   "flocking": false,
+   "bonus_icon": false,
+   "bonus_flags": [
+    "Anatomist",
+    "Backyard Birder",
+    "Bird Feeder",
+    "Forester",
+    "Nest Box Builder",
+    "Passerine Specialist",
+    "Photographer"
+   ]
+  },
+  {
+   "name": "Red-Cockaded Woodpecker",
+   "scientific": "Picoides borealis",
+   "habitats": [
+    "forest"
+   ],
+   "food_cost": {
+    "invertebrate": 1,
+    "fruit": 1
+   },
+   "points": 4,
+   "nest": "cavity",
+   "egg_limit": 2,
+   "wingspan": 36,
+   "power_color": "white",
+   "power_text": "Draw 2 new bonus cards and keep 1.",
+   "predator": false,
+   "flocking": false,
+   "bonus_icon": true,
+   "bonus_flags": [
+    "Forester",
+    "Nest Box Builder",
+    "Photographer",
+    "Viticulturalist"
+   ]
+  },
+  {
+   "name": "Red-Eyed Vireo",
+   "scientific": "Vireo olivaceus",
+   "habitats": [
+    "forest"
+   ],
+   "food_cost": {
+    "slash": [
+     "fruit",
+     "invertebrate"
+    ]
+   },
+   "points": 3,
+   "nest": "wild",
+   "egg_limit": 2,
+   "wingspan": 25,
+   "power_color": "white",
+   "power_text": "Play an additional bird in your [forest]. Pay its normal cost.",
+   "predator": false,
+   "flocking": false,
+   "bonus_icon": false,
+   "bonus_flags": [
+    "Anatomist",
+    "Backyard Birder",
+    "Enclosure Builder",
+    "Forester",
+    "Nest Box Builder",
+    "Passerine Specialist",
+    "Photographer",
+    "Platform Builder",
+    "Viticulturalist",
+    "Wildlife Gardener"
+   ]
+  },
+  {
+   "name": "Red-Headed Woodpecker",
+   "scientific": "Melanerpes erythrocephalus",
+   "habitats": [
+    "forest",
+    "grassland",
+    "wetland"
+   ],
+   "food_cost": {
+    "invertebrate": 1,
+    "seed": 1,
+    "wild": 1
+   },
+   "points": 4,
+   "nest": "cavity",
+   "egg_limit": 3,
+   "wingspan": 43,
+   "power_color": "brown",
+   "power_text": "Gain 1 [seed] from the birdfeeder, if available. You may cache it on this bird.",
+   "predator": false,
+   "flocking": false,
+   "bonus_icon": false,
+   "bonus_flags": [
+    "Anatomist",
+    "Bird Feeder",
+    "Nest Box Builder",
+    "Photographer"
+   ]
+  },
+  {
+   "name": "Red-Shouldered Hawk",
+   "scientific": "Buteo lineatus",
+   "habitats": [
+    "forest"
+   ],
+   "food_cost": {
+    "rodent": 1
+   },
+   "points": 3,
+   "nest": "platform",
+   "egg_limit": 2,
+   "wingspan": 102,
+   "power_color": "brown",
+   "power_text": "Look at a [card] from the deck. If less than 75cm, tuck it behind this bird. If not, discard it.",
+   "predator": true,
+   "flocking": false,
+   "bonus_icon": false,
+   "bonus_flags": [
+    "Anatomist",
+    "Backyard Birder",
+    "Falconer",
+    "Forester",
+    "Large Bird Specialist",
+    "Photographer",
+    "Platform Builder",
+    "Rodentologist"
+   ]
+  },
+  {
+   "name": "Red-Tailed Hawk",
+   "scientific": "Buteo jamaicensis",
+   "habitats": [
+    "forest",
+    "grassland",
+    "wetland"
+   ],
+   "food_cost": {
+    "rodent": 2
+   },
+   "points": 5,
+   "nest": "platform",
+   "egg_limit": 2,
+   "wingspan": 124,
+   "power_color": "brown",
+   "power_text": "Look at a [card] from the deck. If less than 75cm, tuck it behind this bird. If not, discard it.",
+   "predator": true,
+   "flocking": false,
+   "bonus_icon": false,
+   "bonus_flags": [
+    "Anatomist",
+    "Falconer",
+    "Large Bird Specialist",
+    "Photographer",
+    "Platform Builder",
+    "Rodentologist"
+   ]
+  },
+  {
+   "name": "Red-Winged Blackbird",
+   "scientific": "Agelaius phoeniceus",
+   "habitats": [
+    "grassland",
+    "wetland"
+   ],
+   "food_cost": {
+    "seed": 1
+   },
+   "points": 2,
+   "nest": "bowl",
+   "egg_limit": 3,
+   "wingspan": 33,
+   "power_color": "brown",
+   "power_text": "Tuck 1 [card] from your hand behind this bird. If you do, you may also lay 1 [egg] on this bird.",
+   "predator": false,
+   "flocking": true,
+   "bonus_icon": false,
+   "bonus_flags": [
+    "Anatomist",
+    "Backyard Birder",
+    "Bird Counter",
+    "Bird Feeder",
+    "Photographer",
+    "Wildlife Gardener"
+   ]
+  },
+  {
+   "name": "Ring-Billed Gull",
+   "scientific": "Larus delawarensis",
+   "habitats": [
+    "wetland"
+   ],
+   "food_cost": {
+    "wild": 2
+   },
+   "points": 4,
+   "nest": "ground",
+   "egg_limit": 2,
+   "wingspan": 122,
+   "power_color": "brown",
+   "power_text": "Tuck 1 [card] from your hand behind this bird. If you do, draw 1 [card].",
+   "predator": false,
+   "flocking": true,
+   "bonus_icon": false,
+   "bonus_flags": [
+    "Anatomist",
+    "Bird Counter",
+    "Enclosure Builder",
+    "Large Bird Specialist",
+    "Wetland Scientist"
+   ]
+  },
+  {
+   "name": "Rose-Breasted Grosbeak",
+   "scientific": "Pheucticus ludovicianus",
+   "habitats": [
+    "forest"
+   ],
+   "food_cost": {
+    "invertebrate": 1,
+    "seed": 1,
+    "fruit": 1
+   },
+   "points": 6,
+   "nest": "bowl",
+   "egg_limit": 3,
+   "wingspan": 33,
+   "power_color": "brown",
+   "power_text": "Gain 1 [seed] or [fruit] from the birdfeeder, if available.",
+   "predator": false,
+   "flocking": false,
+   "bonus_icon": false,
+   "bonus_flags": [
+    "Anatomist",
+    "Bird Feeder",
+    "Forester",
+    "Photographer",
+    "Viticulturalist",
+    "Wildlife Gardener"
+   ]
+  },
+  {
+   "name": "Roseate Spoonbill",
+   "scientific": "Platalea ajaja",
+   "habitats": [
+    "wetland"
+   ],
+   "food_cost": {
+    "invertebrate": 1,
+    "seed": 1,
+    "fish": 1
+   },
+   "points": 6,
+   "nest": "platform",
+   "egg_limit": 2,
+   "wingspan": 127,
+   "power_color": "white",
+   "power_text": "Draw 2 new bonus cards and keep 1.",
+   "predator": false,
+   "flocking": false,
+   "bonus_icon": true,
+   "bonus_flags": [
+    "Anatomist",
+    "Bird Feeder",
+    "Fishery Manager",
+    "Large Bird Specialist",
+    "Photographer",
+    "Platform Builder",
+    "Wetland Scientist"
+   ]
+  },
+  {
+   "name": "Ruby-Crowned Kinglet",
+   "scientific": "Regulus calendula",
+   "habitats": [
+    "forest"
+   ],
+   "food_cost": {
+    "slash": [
+     "fruit",
+     "invertebrate",
+     "seed"
+    ]
+   },
+   "points": 2,
+   "nest": "bowl",
+   "egg_limit": 3,
+   "wingspan": 20,
+   "power_color": "white",
+   "power_text": "Play an additional bird in your [forest]. Pay its normal cost.",
+   "predator": false,
+   "flocking": false,
+   "bonus_icon": false,
+   "bonus_flags": [
+    "Anatomist",
+    "Backyard Birder",
+    "Bird Feeder",
+    "Forester",
+    "Passerine Specialist",
+    "Photographer",
+    "Viticulturalist",
+    "Wildlife Gardener"
+   ]
+  },
+  {
+   "name": "Ruby-Throated Hummingbird",
+   "scientific": "Archilochus colubris",
+   "habitats": [
+    "forest",
+    "grassland",
+    "wetland"
+   ],
+   "food_cost": {
+    "wild": 1
+   },
+   "points": 4,
+   "nest": "bowl",
+   "egg_limit": 2,
+   "wingspan": 10,
+   "power_color": "brown",
+   "power_text": "Each player gains 1 [die] from the birdfeeder, starting with the player of your choice.",
+   "predator": false,
+   "flocking": false,
+   "bonus_icon": false,
+   "bonus_flags": [
+    "Anatomist",
+    "Passerine Specialist",
+    "Photographer",
+    "Wildlife Gardener"
+   ]
+  },
+  {
+   "name": "Ruddy Duck",
+   "scientific": "Oxyura jamaicensis",
+   "habitats": [
+    "wetland"
+   ],
+   "food_cost": {
+    "slash": [
+     "invertebrate",
+     "seed"
+    ]
+   },
+   "points": 0,
+   "nest": "platform",
+   "egg_limit": 5,
+   "wingspan": 48,
+   "power_color": "brown",
+   "power_text": "Draw 2 [card]. If you do, discard 1 [card] from your hand at the end of your turn.",
+   "predator": false,
+   "flocking": false,
+   "bonus_icon": false,
+   "bonus_flags": [
+    "Backyard Birder",
+    "Bird Feeder",
+    "Photographer",
+    "Platform Builder",
+    "Wetland Scientist"
+   ]
+  },
+  {
+   "name": "Sandhill Crane",
+   "scientific": "Antigone canadensis",
+   "habitats": [
+    "grassland",
+    "wetland"
+   ],
+   "food_cost": {
+    "seed": 2,
+    "wild": 1
+   },
+   "points": 5,
+   "nest": "ground",
+   "egg_limit": 1,
+   "wingspan": 196,
+   "power_color": "brown",
+   "power_text": "Discard 1 [seed] to tuck 2 [card] from the deck behind this bird.",
+   "predator": false,
+   "flocking": true,
+   "bonus_icon": false,
+   "bonus_flags": [
+    "Bird Counter",
+    "Bird Feeder",
+    "Cartographer",
+    "Enclosure Builder",
+    "Large Bird Specialist"
+   ]
+  },
+  {
+   "name": "Savannah Sparrow",
+   "scientific": "Passerculus sandwichensis",
+   "habitats": [
+    "grassland"
+   ],
+   "food_cost": {
+    "slash": [
+     "invertebrate",
+     "seed"
+    ]
+   },
+   "points": 2,
+   "nest": "ground",
+   "egg_limit": 3,
+   "wingspan": 18,
+   "power_color": "white",
+   "power_text": "Play an additional bird in your [grassland]. Pay its normal cost.",
+   "predator": false,
+   "flocking": false,
+   "bonus_icon": false,
+   "bonus_flags": [
+    "Backyard Birder",
+    "Bird Feeder",
+    "Cartographer",
+    "Enclosure Builder",
+    "Passerine Specialist",
+    "Prairie Manager"
+   ]
+  },
+  {
+   "name": "Say's Phoebe",
+   "scientific": "Sayornis saya",
+   "habitats": [
+    "grassland"
+   ],
+   "food_cost": {
+    "invertebrate": 3
+   },
+   "points": 5,
+   "nest": "bowl",
+   "egg_limit": 3,
+   "wingspan": 33,
+   "power_color": "white",
+   "power_text": "Lay 1 [egg] on each of your birds with a [bowl] nest.",
+   "predator": false,
+   "flocking": false,
+   "bonus_icon": false,
+   "bonus_flags": [
+    "Food Web Expert",
+    "Historian",
+    "Prairie Manager",
+    "Wildlife Gardener"
+   ]
+  },
+  {
+   "name": "Scissor-Tailed Flycatcher",
+   "scientific": "Tyrannus forficatus",
+   "habitats": [
+    "grassland"
+   ],
+   "food_cost": {
+    "invertebrate": 2,
+    "fruit": 1
+   },
+   "points": 8,
+   "nest": "bowl",
+   "egg_limit": 2,
+   "wingspan": 38,
+   "power_color": "brown",
+   "power_text": "All players gain 1 [invertebrate] from the supply.",
+   "predator": false,
+   "flocking": false,
+   "bonus_icon": false,
+   "bonus_flags": [
+    "Anatomist",
+    "Prairie Manager",
+    "Viticulturalist",
+    "Wildlife Gardener"
+   ]
+  },
+  {
+   "name": "Snowy Egret",
+   "scientific": "Egretta thula",
+   "habitats": [
+    "wetland"
+   ],
+   "food_cost": {
+    "slash": [
+     "fish",
+     "invertebrate"
+    ]
+   },
+   "points": 4,
+   "nest": "platform",
+   "egg_limit": 2,
+   "wingspan": 104,
+   "power_color": "brown",
+   "power_text": "Roll all dice not in birdfeeder. If any are [fish], cache 1 [fish] from the supply on this bird.",
+   "predator": true,
+   "flocking": false,
+   "bonus_icon": false,
+   "bonus_flags": [
+    "Falconer",
+    "Fishery Manager",
+    "Large Bird Specialist",
+    "Photographer",
+    "Platform Builder",
+    "Wetland Scientist"
+   ]
+  },
+  {
+   "name": "Song Sparrow",
+   "scientific": "Melospiza melodia",
+   "habitats": [
+    "forest",
+    "grassland",
+    "wetland"
+   ],
+   "food_cost": {
+    "slash": [
+     "fruit",
+     "invertebrate",
+     "seed"
+    ]
+   },
+   "points": 0,
+   "nest": "bowl",
+   "egg_limit": 5,
+   "wingspan": 20,
+   "power_color": "brown",
+   "power_text": "If this bird is to the right of all other birds in its habitat, move it to another habitat.",
+   "predator": false,
+   "flocking": false,
+   "bonus_icon": false,
+   "bonus_flags": [
+    "Backyard Birder",
+    "Bird Feeder",
+    "Passerine Specialist",
+    "Viticulturalist",
+    "Wildlife Gardener"
+   ]
+  },
+  {
+   "name": "Spotted Owl",
+   "scientific": "Strix occidentalis",
+   "habitats": [
+    "forest"
+   ],
+   "food_cost": {
+    "rodent": 2
+   },
+   "points": 5,
+   "nest": "cavity",
+   "egg_limit": 1,
+   "wingspan": 102,
+   "power_color": "white",
+   "power_text": "Draw 2 new bonus cards and keep 1.",
+   "predator": false,
+   "flocking": false,
+   "bonus_icon": true,
+   "bonus_flags": [
+    "Forester",
+    "Large Bird Specialist",
+    "Nest Box Builder",
+    "Rodentologist"
+   ]
+  },
+  {
+   "name": "Spotted Sandpiper",
+   "scientific": "Actitis macularius",
+   "habitats": [
+    "wetland"
+   ],
+   "food_cost": {
+    "invertebrate": 1
+   },
+   "points": 5,
+   "nest": "ground",
+   "egg_limit": 2,
+   "wingspan": 38,
+   "power_color": "brown",
+   "power_text": "All players draw 1 [card] from the deck.",
+   "predator": false,
+   "flocking": false,
+   "bonus_icon": false,
+   "bonus_flags": [
+    "Enclosure Builder",
+    "Food Web Expert",
+    "Wetland Scientist"
+   ]
+  },
+  {
+   "name": "Spotted Towhee",
+   "scientific": "Pipilo maculatus",
+   "habitats": [
+    "forest",
+    "grassland"
+   ],
+   "food_cost": {
+    "slash": [
+     "fruit",
+     "invertebrate",
+     "seed"
+    ]
+   },
+   "points": 0,
+   "nest": "ground",
+   "egg_limit": 4,
+   "wingspan": 28,
+   "power_color": "brown",
+   "power_text": "Gain 1 [seed] from the supply.",
+   "predator": false,
+   "flocking": false,
+   "bonus_icon": false,
+   "bonus_flags": [
+    "Backyard Birder",
+    "Bird Feeder",
+    "Enclosure Builder",
+    "Passerine Specialist",
+    "Viticulturalist"
+   ]
+  },
+  {
+   "name": "Sprague's Pipit",
+   "scientific": "Anthus spragueii",
+   "habitats": [
+    "grassland"
+   ],
+   "food_cost": {
+    "invertebrate": 1,
+    "seed": 1
+   },
+   "points": 3,
+   "nest": "ground",
+   "egg_limit": 3,
+   "wingspan": 25,
+   "power_color": "white",
+   "power_text": "Draw 2 new bonus cards and keep 1.",
+   "predator": false,
+   "flocking": false,
+   "bonus_icon": true,
+   "bonus_flags": [
+    "Backyard Birder",
+    "Bird Feeder",
+    "Enclosure Builder",
+    "Historian",
+    "Passerine Specialist",
+    "Prairie Manager"
+   ]
+  },
+  {
+   "name": "Steller's Jay",
+   "scientific": "Cyanocitta stelleri",
+   "habitats": [
+    "forest"
+   ],
+   "food_cost": {
+    "seed": 2,
+    "wild": 1
+   },
+   "points": 5,
+   "nest": "bowl",
+   "egg_limit": 2,
+   "wingspan": 48,
+   "power_color": "brown",
+   "power_text": "Gain 1 [seed] from the birdfeeder, if available. You may cache it on this bird.",
+   "predator": false,
+   "flocking": false,
+   "bonus_icon": false,
+   "bonus_flags": [
+    "Bird Feeder",
+    "Forester",
+    "Historian",
+    "Wildlife Gardener"
+   ]
+  },
+  {
+   "name": "Swainson's Hawk",
+   "scientific": "Buteo swainsoni",
+   "habitats": [
+    "grassland"
+   ],
+   "food_cost": {
+    "invertebrate": 1,
+    "rodent": 1
+   },
+   "points": 5,
+   "nest": "platform",
+   "egg_limit": 2,
+   "wingspan": 130,
+   "power_color": "brown",
+   "power_text": "Look at a [card] from the deck. If less than 75cm, tuck it behind this bird. If not, discard it.",
+   "predator": true,
+   "flocking": false,
+   "bonus_icon": false,
+   "bonus_flags": [
+    "Falconer",
+    "Historian",
+    "Large Bird Specialist",
+    "Platform Builder",
+    "Prairie Manager",
+    "Rodentologist"
+   ]
+  },
+  {
+   "name": "Tree Swallow",
+   "scientific": "Tachycineta bicolor",
+   "habitats": [
+    "wetland"
+   ],
+   "food_cost": {
+    "invertebrate": 1,
+    "fruit": 1
+   },
+   "points": 3,
+   "nest": "cavity",
+   "egg_limit": 4,
+   "wingspan": 38,
+   "power_color": "brown",
+   "power_text": "Tuck 1 [card] from your hand behind this bird. If you do, draw 1 [card].",
+   "predator": false,
+   "flocking": true,
+   "bonus_icon": false,
+   "bonus_flags": [
+    "Backyard Birder",
+    "Bird Counter",
+    "Nest Box Builder",
+    "Viticulturalist",
+    "Wetland Scientist"
+   ]
+  },
+  {
+   "name": "Trumpeter Swan",
+   "scientific": "Cygnus buccinator",
+   "habitats": [
+    "wetland"
+   ],
+   "food_cost": {
+    "seed": 2,
+    "wild": 1
+   },
+   "points": 9,
+   "nest": "ground",
+   "egg_limit": 2,
+   "wingspan": 203,
+   "power_color": "none",
+   "power_text": null,
+   "predator": false,
+   "flocking": false,
+   "bonus_icon": false,
+   "bonus_flags": [
+    "Bird Feeder",
+    "Enclosure Builder",
+    "Large Bird Specialist",
+    "Wetland Scientist"
+   ]
+  },
+  {
+   "name": "Tufted Titmouse",
+   "scientific": "Baeolophus bicolor",
+   "habitats": [
+    "forest"
+   ],
+   "food_cost": {
+    "slash": [
+     "fruit",
+     "invertebrate",
+     "seed"
+    ]
+   },
+   "points": 2,
+   "nest": "cavity",
+   "egg_limit": 3,
+   "wingspan": 25,
+   "power_color": "white",
+   "power_text": "Play an additional bird in your [forest]. Pay its normal cost.",
+   "predator": false,
+   "flocking": false,
+   "bonus_icon": false,
+   "bonus_flags": [
+    "Anatomist",
+    "Backyard Birder",
+    "Bird Feeder",
+    "Forester",
+    "Nest Box Builder",
+    "Passerine Specialist",
+    "Viticulturalist"
+   ]
+  },
+  {
+   "name": "Turkey Vulture",
+   "scientific": "Cathartes aura",
+   "habitats": [
+    "forest",
+    "grassland",
+    "wetland"
+   ],
+   "food_cost": {},
+   "points": 1,
+   "nest": "cavity",
+   "egg_limit": 1,
+   "wingspan": 170,
+   "power_color": "pink",
+   "power_text": "When another player's [predator] succeeds, gain 1 [die] from the birdfeeder.",
+   "predator": false,
+   "flocking": false,
+   "bonus_icon": false,
+   "bonus_flags": [
+    "Backyard Birder",
+    "Large Bird Specialist",
+    "Nest Box Builder"
+   ]
+  },
+  {
+   "name": "Violet-Green Swallow",
+   "scientific": "Tachycineta thalassina",
+   "habitats": [
+    "forest",
+    "grassland",
+    "wetland"
+   ],
+   "food_cost": {
+    "invertebrate": 2
+   },
+   "points": 3,
+   "nest": "cavity",
+   "egg_limit": 3,
+   "wingspan": 36,
+   "power_color": "brown",
+   "power_text": "Tuck 1 [card] from your hand behind this bird. If you do, draw 1 [card].",
+   "predator": false,
+   "flocking": true,
+   "bonus_icon": false,
+   "bonus_flags": [
+    "Backyard Birder",
+    "Bird Counter",
+    "Food Web Expert",
+    "Nest Box Builder",
+    "Photographer"
+   ]
+  },
+  {
+   "name": "Western Meadowlark",
+   "scientific": "Sturnella neglecta",
+   "habitats": [
+    "grassland"
+   ],
+   "food_cost": {
+    "invertebrate": 1,
+    "seed": 1
+   },
+   "points": 2,
+   "nest": "ground",
+   "egg_limit": 4,
+   "wingspan": 38,
+   "power_color": "brown",
+   "power_text": "All players lay 1 [egg] on any 1 [ground] bird. You may lay 1 [egg] on 1 additional [ground] bird.",
+   "predator": false,
+   "flocking": false,
+   "bonus_icon": false,
+   "bonus_flags": [
+    "Backyard Birder",
+    "Bird Feeder",
+    "Cartographer",
+    "Enclosure Builder",
+    "Prairie Manager"
+   ]
+  },
+  {
+   "name": "Western Tanager",
+   "scientific": "Piranga ludoviciana",
+   "habitats": [
+    "forest"
+   ],
+   "food_cost": {
+    "invertebrate": 2,
+    "fruit": 1
+   },
+   "points": 6,
+   "nest": "bowl",
+   "egg_limit": 2,
+   "wingspan": 30,
+   "power_color": "brown",
+   "power_text": "Gain 1 [invertebrate] or [fruit] from the birdfeeder, if available.",
+   "predator": false,
+   "flocking": false,
+   "bonus_icon": false,
+   "bonus_flags": [
+    "Cartographer",
+    "Forester",
+    "Passerine Specialist",
+    "Viticulturalist",
+    "Wildlife Gardener"
+   ]
+  },
+  {
+   "name": "White-Breasted Nuthatch",
+   "scientific": "Sitta carolinensis",
+   "habitats": [
+    "forest"
+   ],
+   "food_cost": {
+    "slash": [
+     "invertebrate",
+     "seed"
+    ]
+   },
+   "points": 2,
+   "nest": "cavity",
+   "egg_limit": 3,
+   "wingspan": 28,
+   "power_color": "brown",
+   "power_text": "Cache 1 [seed] from the supply on this bird.",
+   "predator": false,
+   "flocking": false,
+   "bonus_icon": false,
+   "bonus_flags": [
+    "Anatomist",
+    "Backyard Birder",
+    "Bird Feeder",
+    "Forester",
+    "Nest Box Builder",
+    "Passerine Specialist",
+    "Photographer"
+   ]
+  },
+  {
+   "name": "White-Crowned Sparrow",
+   "scientific": "Zonotrichia leucophrys",
+   "habitats": [
+    "forest",
+    "grassland",
+    "wetland"
+   ],
+   "food_cost": {
+    "invertebrate": 1,
+    "seed": 1
+   },
+   "points": 2,
+   "nest": "ground",
+   "egg_limit": 5,
+   "wingspan": 25,
+   "power_color": "brown",
+   "power_text": "If this bird is to the right of all other birds in its habitat, move it to another habitat.",
+   "predator": false,
+   "flocking": false,
+   "bonus_icon": false,
+   "bonus_flags": [
+    "Anatomist",
+    "Backyard Birder",
+    "Bird Feeder",
+    "Enclosure Builder",
+    "Passerine Specialist",
+    "Photographer"
+   ]
+  },
+  {
+   "name": "White-Faced Ibis",
+   "scientific": "Plegadis chihi",
+   "habitats": [
+    "wetland"
+   ],
+   "food_cost": {
+    "invertebrate": 2,
+    "fish": 1
+   },
+   "points": 8,
+   "nest": "platform",
+   "egg_limit": 2,
+   "wingspan": 91,
+   "power_color": "brown",
+   "power_text": "Roll all dice not in birdfeeder. If any are [fish], cache 1 [fish] from the supply on this bird.",
+   "predator": true,
+   "flocking": false,
+   "bonus_icon": false,
+   "bonus_flags": [
+    "Anatomist",
+    "Falconer",
+    "Fishery Manager",
+    "Large Bird Specialist",
+    "Photographer",
+    "Platform Builder",
+    "Wetland Scientist"
+   ]
+  },
+  {
+   "name": "Whooping Crane",
+   "scientific": "Grus americana",
+   "habitats": [
+    "wetland"
+   ],
+   "food_cost": {
+    "wild": 3
+   },
+   "points": 6,
+   "nest": "ground",
+   "egg_limit": 1,
+   "wingspan": 221,
+   "power_color": "white",
+   "power_text": "Draw 2 new bonus cards and keep 1.",
+   "predator": false,
+   "flocking": false,
+   "bonus_icon": true,
+   "bonus_flags": [
+    "Enclosure Builder",
+    "Large Bird Specialist",
+    "Wetland Scientist"
+   ]
+  },
+  {
+   "name": "Wild Turkey",
+   "scientific": "Meleagris gallopavo",
+   "habitats": [
+    "forest",
+    "grassland"
+   ],
+   "food_cost": {
+    "seed": 2,
+    "fruit": 1
+   },
+   "points": 8,
+   "nest": "ground",
+   "egg_limit": 5,
+   "wingspan": 135,
+   "power_color": "none",
+   "power_text": null,
+   "predator": false,
+   "flocking": false,
+   "bonus_icon": false,
+   "bonus_flags": [
+    "Bird Feeder",
+    "Enclosure Builder",
+    "Large Bird Specialist",
+    "Viticulturalist"
+   ]
+  },
+  {
+   "name": "Willet",
+   "scientific": "Tringa semipalmata",
+   "habitats": [
+    "wetland"
+   ],
+   "food_cost": {
+    "slash": [
+     "fish",
+     "invertebrate"
+    ]
+   },
+   "points": 4,
+   "nest": "ground",
+   "egg_limit": 2,
+   "wingspan": 66,
+   "power_color": "brown",
+   "power_text": "Roll all dice not in birdfeeder. If any are [fish], cache 1 [fish] from the supply on this bird.",
+   "predator": true,
+   "flocking": false,
+   "bonus_icon": false,
+   "bonus_flags": [
+    "Enclosure Builder",
+    "Falconer",
+    "Fishery Manager",
+    "Large Bird Specialist",
+    "Wetland Scientist"
+   ]
+  },
+  {
+   "name": "Wilson's Snipe",
+   "scientific": "Gallinago delicata",
+   "habitats": [
+    "wetland"
+   ],
+   "food_cost": {
+    "invertebrate": 1
+   },
+   "points": 5,
+   "nest": "ground",
+   "egg_limit": 2,
+   "wingspan": 41,
+   "power_color": "brown",
+   "power_text": "All players draw 1 [card] from the deck.",
+   "predator": false,
+   "flocking": false,
+   "bonus_icon": false,
+   "bonus_flags": [
+    "Enclosure Builder",
+    "Food Web Expert",
+    "Historian",
+    "Wetland Scientist"
+   ]
+  },
+  {
+   "name": "Wood Duck",
+   "scientific": "Aix sponsa",
+   "habitats": [
+    "forest",
+    "wetland"
+   ],
+   "food_cost": {
+    "seed": 2,
+    "fruit": 1
+   },
+   "points": 4,
+   "nest": "cavity",
+   "egg_limit": 4,
+   "wingspan": 76,
+   "power_color": "brown",
+   "power_text": "Draw 2 [card]. If you do, discard 1 [card] from your hand at the end of your turn.",
+   "predator": false,
+   "flocking": false,
+   "bonus_icon": false,
+   "bonus_flags": [
+    "Bird Feeder",
+    "Large Bird Specialist",
+    "Nest Box Builder",
+    "Viticulturalist"
+   ]
+  },
+  {
+   "name": "Wood Stork",
+   "scientific": "Mycteria americana",
+   "habitats": [
+    "wetland"
+   ],
+   "food_cost": {
+    "fish": 1,
+    "rodent": 1,
+    "wild": 1
+   },
+   "points": 6,
+   "nest": "platform",
+   "egg_limit": 2,
+   "wingspan": 155,
+   "power_color": "white",
+   "power_text": "Draw 2 new bonus cards and keep 1.",
+   "predator": false,
+   "flocking": false,
+   "bonus_icon": true,
+   "bonus_flags": [
+    "Fishery Manager",
+    "Large Bird Specialist",
+    "Platform Builder",
+    "Rodentologist",
+    "Wetland Scientist"
+   ]
+  },
+  {
+   "name": "Yellow-Bellied Sapsucker",
+   "scientific": "Sphyrapicus varius",
+   "habitats": [
+    "forest"
+   ],
+   "food_cost": {
+    "invertebrate": 1,
+    "fruit": 1
+   },
+   "points": 3,
+   "nest": "cavity",
+   "egg_limit": 3,
+   "wingspan": 41,
+   "power_color": "brown",
+   "power_text": "Gain 1 [invertebrate] from the supply.",
+   "predator": false,
+   "flocking": false,
+   "bonus_icon": false,
+   "bonus_flags": [
+    "Anatomist",
+    "Backyard Birder",
+    "Forester",
+    "Nest Box Builder",
+    "Photographer",
+    "Viticulturalist"
+   ]
+  },
+  {
+   "name": "Yellow-Billed Cuckoo",
+   "scientific": "Coccyzus americanus",
+   "habitats": [
+    "forest"
+   ],
+   "food_cost": {
+    "invertebrate": 2,
+    "wild": 1
+   },
+   "points": 5,
+   "nest": "platform",
+   "egg_limit": 2,
+   "wingspan": 46,
+   "power_color": "pink",
+   "power_text": "When another player takes the \u201clay eggs\u201d action, lay 1 [egg] on a bird with a [bowl] nest.",
+   "predator": false,
+   "flocking": false,
+   "bonus_icon": false,
+   "bonus_flags": [
+    "Anatomist",
+    "Forester",
+    "Photographer",
+    "Platform Builder"
+   ]
+  },
+  {
+   "name": "Yellow-Breasted Chat",
+   "scientific": "Icteria virens",
+   "habitats": [
+    "forest",
+    "grassland",
+    "wetland"
+   ],
+   "food_cost": {
+    "invertebrate": 1,
+    "fruit": 2
+   },
+   "points": 5,
+   "nest": "bowl",
+   "egg_limit": 3,
+   "wingspan": 25,
+   "power_color": "brown",
+   "power_text": "If this bird is to the right of all other birds in its habitat, move it to another habitat.",
+   "predator": false,
+   "flocking": false,
+   "bonus_icon": false,
+   "bonus_flags": [
+    "Anatomist",
+    "Passerine Specialist",
+    "Photographer",
+    "Viticulturalist",
+    "Wildlife Gardener"
+   ]
+  },
+  {
+   "name": "Yellow-Headed Blackbird",
+   "scientific": "Xanthocephalus xanthocephalus",
+   "habitats": [
+    "wetland"
+   ],
+   "food_cost": {
+    "invertebrate": 1,
+    "seed": 1
+   },
+   "points": 4,
+   "nest": "bowl",
+   "egg_limit": 3,
+   "wingspan": 38,
+   "power_color": "brown",
+   "power_text": "Tuck 1 [card] from your hand behind this bird. If you do, you may also lay 1 [egg] on this bird.",
+   "predator": false,
+   "flocking": true,
+   "bonus_icon": false,
+   "bonus_flags": [
+    "Anatomist",
+    "Bird Counter",
+    "Bird Feeder",
+    "Photographer",
+    "Wetland Scientist",
+    "Wildlife Gardener"
+   ]
+  },
+  {
+   "name": "Yellow-Rumped Warbler",
+   "scientific": "Setophaga coronata",
+   "habitats": [
+    "forest"
+   ],
+   "food_cost": {
+    "slash": [
+     "fruit",
+     "invertebrate",
+     "seed"
+    ]
+   },
+   "points": 1,
+   "nest": "bowl",
+   "egg_limit": 4,
+   "wingspan": 23,
+   "power_color": "brown",
+   "power_text": "Tuck 1 [card] from your hand behind this bird. If you do, draw 1 [card].",
+   "predator": false,
+   "flocking": true,
+   "bonus_icon": false,
+   "bonus_flags": [
+    "Anatomist",
+    "Backyard Birder",
+    "Bird Counter",
+    "Bird Feeder",
+    "Forester",
+    "Passerine Specialist",
+    "Photographer",
+    "Viticulturalist",
+    "Wildlife Gardener"
+   ]
+  }
+ ],
+ "bonus_cards": [
+  {
+   "name": "Anatomist",
+   "condition": "Birds with body parts in their names",
+   "vp": "2 to 3 birds: 3[point]; 4+ birds: 7[point]",
+   "percent": 22
+  },
+  {
+   "name": "Backyard Birder",
+   "condition": "Birds worth less than 4 points",
+   "vp": "5 to 6 birds: 3[point]; 6+ birds: 6[point]",
+   "percent": 42
+  },
+  {
+   "name": "Bird Counter",
+   "condition": "Birds with a [flocking] power",
+   "vp": "2[point] per bird",
+   "percent": 15
+  },
+  {
+   "name": "Bird Feeder",
+   "condition": "Birds that eat [seed]",
+   "vp": "5 to 7 birds: 3[point]; 8+ birds: 7[point]",
+   "percent": 44
+  },
+  {
+   "name": "Breeding Manager",
+   "condition": "Birds that have at least 4 eggs laid on them",
+   "vp": "1[point] per bird",
+   "percent": 28
+  },
+  {
+   "name": "Cartographer",
+   "condition": "Birds with geography terms in their name",
+   "vp": "2 to 3 birds: 3[point]; 4+ birds: 7[point]",
+   "percent": 21
+  },
+  {
+   "name": "Ecologist",
+   "condition": "Birds in your habitat with the fewest birds.",
+   "vp": "2[point] per bird",
+   "percent": "-"
+  },
+  {
+   "name": "Enclosure Builder",
+   "condition": "Birds with [ground] nests",
+   "vp": "4 to 5 birds: 4[point]; 6+ birds: 7[point]",
+   "percent": 31
+  },
+  {
+   "name": "Falconer",
+   "condition": "Birds with a [predator] power",
+   "vp": "2[point] per bird",
+   "percent": 13
+  },
+  {
+   "name": "Fishery Manager",
+   "condition": "Birds that eat [fish]",
+   "vp": "2 to 3 birds: 3[point]; 4+ birds: 8[point]",
+   "percent": 18
+  },
+  {
+   "name": "Food Web Expert",
+   "condition": "Birds that eat only [invertebrate]",
+   "vp": "2[point] per bird",
+   "percent": 9
+  },
+  {
+   "name": "Forester",
+   "condition": "Birds that can only live in [forest]",
+   "vp": "3 to 4 birds: 4[point]; 5 birds: 8[point]",
+   "percent": 24
+  },
+  {
+   "name": "Historian",
+   "condition": "Birds named after a person",
+   "vp": "2[point] per bird",
+   "percent": 11
+  },
+  {
+   "name": "Large Bird Specialist",
+   "condition": "Birds with wingspans over 65 cm",
+   "vp": "4 to 5 birds: 3[point]; 6+ birds: 6[point]",
+   "percent": 35
+  },
+  {
+   "name": "Nest Box Builder",
+   "condition": "Birds with [cavity] nests",
+   "vp": "4 to 5 birds: 4[point]; 6+ birds: 7[point]",
+   "percent": 31
+  },
+  {
+   "name": "Omnivore Specialist",
+   "condition": "Birds that eat [wild]",
+   "vp": "2[point] per bird",
+   "percent": 16
+  },
+  {
+   "name": "Oologist",
+   "condition": "Birds that have at least 1 egg laid on them",
+   "vp": "7 to 8 birds: 3[point]; 9+ birds: 6[point]",
+   "percent": "-"
+  },
+  {
+   "name": "Passerine Specialist",
+   "condition": "Birds with wingspans 30 cm or less",
+   "vp": "4 to 5 birds: 3[point]; 6+ birds: 6[point]",
+   "percent": 35
+  },
+  {
+   "name": "Photographer",
+   "condition": "Birds with colors in their names",
+   "vp": "4 to 5 birds: 3[point]; 6+ birds: 6[point]",
+   "percent": 34
+  },
+  {
+   "name": "Platform Builder",
+   "condition": "Birds with [platform] nests",
+   "vp": "4 to 5 birds: 4[point]; 6+ birds: 7[point]",
+   "percent": 31
+  },
+  {
+   "name": "Prairie Manager",
+   "condition": "Birds that can only live in [grassland]",
+   "vp": "2 to 3 birds: 3[point]; 4+ birds: 8[point]",
+   "percent": 19
+  },
+  {
+   "name": "Rodentologist",
+   "condition": "Birds that eat [rodent]",
+   "vp": "2[point] per bird",
+   "percent": 15
+  },
+  {
+   "name": "Visionary Leader",
+   "condition": "Bird cards in hand at end of game",
+   "vp": "5 to 7 birds: 4[point]; 8+ birds: 7[point]",
+   "percent": "-"
+  },
+  {
+   "name": "Viticulturalist",
+   "condition": "Birds that eat [fruit]",
+   "vp": "2 to 3 birds: 3[point]; 4+ birds: 7[point]",
+   "percent": 22
+  },
+  {
+   "name": "Wetland Scientist",
+   "condition": "Birds that can only live in [wetland]",
+   "vp": "3 to 4 birds: 3[point]; 5 birds: 7[point]",
+   "percent": 26
+  },
+  {
+   "name": "Wildlife Gardener",
+   "condition": "Birds with [bowl] nests",
+   "vp": "4 to 5 birds: 4[point]; 6+ birds: 7[point]",
+   "percent": 31
+  }
+ ],
+ "goals": [
+  {
+   "goal": "[bird] in [forest]",
+   "reverse": "[egg] in forest"
+  },
+  {
+   "goal": "[bird] in [grassland]",
+   "reverse": "[egg] in grassland"
+  },
+  {
+   "goal": "[bird] in [wetland]",
+   "reverse": "[egg] in wetland"
+  },
+  {
+   "goal": "[bowl] [bird] with [egg]",
+   "reverse": "[egg] in [bowl]"
+  },
+  {
+   "goal": "[cavity] [bird] with [egg]",
+   "reverse": "[egg] in [cavity]"
+  },
+  {
+   "goal": "[egg] in [bowl]",
+   "reverse": "[bowl] [bird] with [egg]"
+  },
+  {
+   "goal": "[egg] in [cavity]",
+   "reverse": "[cavity] [bird] with [egg]"
+  },
+  {
+   "goal": "[egg] in [forest]",
+   "reverse": "[bird] in forest"
+  },
+  {
+   "goal": "[egg] in [grassland]",
+   "reverse": "[bird] in grassland"
+  },
+  {
+   "goal": "[egg] in [ground]",
+   "reverse": "[ground] [bird] with [egg]"
+  },
+  {
+   "goal": "[egg] in [platform]",
+   "reverse": "[goal] [bird] with [platform]"
+  },
+  {
+   "goal": "[egg] in [wetland]",
+   "reverse": "[bird] in wetland"
+  },
+  {
+   "goal": "[ground] [bird] with [egg]",
+   "reverse": "[egg] in [ground]"
+  },
+  {
+   "goal": "[platform] [bird] with [egg]",
+   "reverse": "[egg] in [platform]"
+  },
+  {
+   "goal": "sets of [egg][egg][egg] in [wetland][grassland][forest]",
+   "reverse": "total [bird]"
+  },
+  {
+   "goal": "total [bird]",
+   "reverse": "sets of [egg][egg][egg] in [wetland][grassland][forest]"
+  }
+ ]
+}

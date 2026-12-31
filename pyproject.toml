@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "wingspan-rl"
+version = "0.1.0"
+description = "Unofficial Wingspan base-game simulator with a Gymnasium-style RL environment"
+readme = "README.md"
+keywords = ["wingspan", "reinforcement-learning", "mcts", "board-game"]
+requires-python = ">=3.11"
+dependencies = ["numpy>=1.26,<3"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8,<9"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+"wingspan_rl.data" = ["*.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

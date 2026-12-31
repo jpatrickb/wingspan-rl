@@ -1,0 +1,35 @@
+wingspan-rl -- licensing and provenance notice
+================================================
+
+Original source code in this repository is licensed under the MIT License
+(see LICENSE), copyright (c) 2026 Patrick Beal.
+
+Card data
+---------
+src/wingspan_rl/data/cards.json is adapted from the Wingsearch dataset
+(https://github.com/navarog/wingsearch), itself derived from
+TawnyFrogmouth's BoardGameGeek bird-card spreadsheet
+(https://boardgamegeek.com/filepage/193164/wingspan-bird-card-spreadsheet).
+Wingsearch is licensed under GPL-3.0; cards.json is therefore licensed
+under GPL-3.0-only (full text in LICENSES/GPL-3.0.txt), not MIT.
+
+Modifications made by tools/transform_data.py: filtered to the base game,
+flavor text / art / rulings fields removed, fields renamed and normalized
+(habitats, food costs, nest types, power colors), per-bird bonus-card
+qualifying flags computed. Short mechanical power text and bonus-card
+condition/VP strings are retained from the dataset (with bracket tokens
+such as [seed] standing in for printed icons) because the engine dispatches
+on them; they are not paraphrases. No flavor text, art, or official icons
+are included.
+
+The upstream Wingsearch version/commit the data was taken from was not
+recorded when the data was generated; pinning it is a known TODO.
+
+Wingspan / Stonemaier Games
+---------------------------
+Neither license above grants any rights in Wingspan or other Stonemaier
+Games intellectual property. This is not an official Stonemaier product.
+This is an unofficial, fan-made research project, not affiliated with,
+endorsed by, or sponsored by Stonemaier Games. Wingspan and Stonemaier
+Games are trademarks of their respective owners; card names and game
+mechanics are used only to identify and simulate the game for research.
